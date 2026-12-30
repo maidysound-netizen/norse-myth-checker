@@ -1,0 +1,224 @@
+{
+ "input": "small",
+ "turn": "2",
+ "team": {
+  "sentences": [
+   "토르가 허리띠를 매면 힘이 두 배가 된다.",
+   "토르는 묠니르를 잡을 때 쇠장갑을 낀다.",
+   "묠니르는 손잡이가 조금 짧다."
+  ],
+  "skipped": [],
+  "tasks": [
+   {
+    "title": "토르와 묠니르의 장비",
+    "brief": "에다에서 Thor의 힘의 허리띠, 쇠장갑, 망치 Mjölnir의 손잡이 제작 이야기를 찾아 세 문장과 맞춰 본다.",
+    "numbers": [
+     1,
+     2,
+     3
+    ],
+    "idx": 0
+   }
+  ],
+  "works": [
+   {
+    "idx": 0,
+    "title": "토르와 묠니르의 장비",
+    "round": 1,
+    "order": "과제: 토르와 묠니르의 장비\n지시: 에다에서 Thor의 힘의 허리띠, 쇠장갑, 망치 Mjölnir의 손잡이 제작 이야기를 찾아 세 문장과 맞춰 본다.\n\n맡은 문장\n1. 토르가 허리띠를 매면 힘이 두 배가 된다.\n2. 토르는 묠니르를 잡을 때 쇠장갑을 낀다.\n3. 묠니르는 손잡이가 조금 짧다.",
+    "items": [
+     {
+      "number": 1,
+      "verdict": "원전에 있음",
+      "passage_id": "P0076",
+      "quote": "The second treasure he possesses is Megingjarder (belt of strength); when he girds himself with it his strength is doubled.",
+      "reason": "원전은 토르가 힘의 허리띠를 매면 힘이 두 배가 된다고 말한다."
+     },
+     {
+      "number": 2,
+      "verdict": "원전에 있음",
+      "passage_id": "P0076",
+      "quote": "His third treasure that is of so great value is his iron gloves; these he cannot do without when he lays hold of the hammer’s haft.",
+      "reason": "원전은 토르가 망치 자루를 잡을 때 쇠장갑 없이는 할 수 없다고 말한다."
+     },
+     {
+      "number": 3,
+      "verdict": "원전에 있음",
+      "passage_id": "P0238",
+      "quote": "but it had one fault, which was, that the handle was rather short.",
+      "reason": "원전은 묠니르의 결점이 손잡이가 다소 짧은 것이라고 말한다."
+     }
+    ],
+    "queries": [
+     "Thor belt of strength iron gloves Mjollnir handle short Prose Edda",
+     "Thor Megingjard gloves Mjolnir handle Sindri Brokkr",
+     "Mjolnir handle short Brokkr Sindri fly iron Edda"
+    ],
+    "tokens": 7062,
+    "error": ""
+   }
+  ],
+  "problems": [],
+  "verdicts": [
+   {
+    "number": 1,
+    "verdict": "원전에 있음",
+    "passage_id": "P0076",
+    "quote": "The second treasure he possesses is Megingjarder (belt of strength); when he girds himself with it his strength is doubled.",
+    "reason": "원전은 토르가 힘의 허리띠를 매면 힘이 두 배가 된다고 말한다.",
+    "round": 1,
+    "worker": 1,
+    "place": "Gylfaginning VIII장 「The Asas」 21절 (2)",
+    "book": "산문 에다"
+   },
+   {
+    "number": 2,
+    "verdict": "원전에 있음",
+    "passage_id": "P0076",
+    "quote": "His third treasure that is of so great value is his iron gloves; these he cannot do without when he lays hold of the hammer’s haft.",
+    "reason": "원전은 토르가 망치 자루를 잡을 때 쇠장갑 없이는 할 수 없다고 말한다.",
+    "round": 1,
+    "worker": 1,
+    "place": "Gylfaginning VIII장 「The Asas」 21절 (2)",
+    "book": "산문 에다"
+   },
+   {
+    "number": 3,
+    "verdict": "원전에 있음",
+    "passage_id": "P0238",
+    "quote": "but it had one fault, which was, that the handle was rather short.",
+    "reason": "원전은 묠니르의 결점이 손잡이가 다소 짧은 것이라고 말한다.",
+    "round": 1,
+    "worker": 1,
+    "place": "Skáldskaparmál 「Loke’S Wager With The Dwarfs」 (5)",
+    "book": "산문 에다"
+   }
+  ],
+  "rewrite": [
+   {
+    "text": "토르는 힘의 허리띠를 매면 힘이 두 배가 돼요.",
+    "numbers": [
+     1
+    ]
+   },
+   {
+    "text": "토르는 망치 자루를 잡을 때 꼭 필요한 쇠장갑을 껴요.",
+    "numbers": [
+     2
+    ]
+   },
+   {
+    "text": "묠니르는 손잡이가 다소 짧다는 결점이 있어요.",
+    "numbers": [
+     3
+    ]
+   }
+  ],
+  "times": [
+   {
+    "name": "기획",
+    "begin": 0.0,
+    "end": 2.6
+   },
+   {
+    "name": "대조관 1",
+    "begin": 2.6,
+    "end": 11.3,
+    "title": "토르와 묠니르의 장비",
+    "round": 1
+   },
+   {
+    "name": "점검",
+    "begin": 11.3,
+    "end": 13.1,
+    "round": 1
+   },
+   {
+    "name": "종합",
+    "begin": 13.1,
+    "end": 15.4
+   }
+  ],
+  "lead_tokens": 3828,
+  "searches": 3,
+  "tokens": 10890,
+  "seconds": 15.4
+ },
+ "single": {
+  "sentences": [
+   "토르가 허리띠를 매면 힘이 두 배가 된다.",
+   "토르는 묠니르를 잡을 때 쇠장갑을 낀다.",
+   "묠니르는 손잡이가 조금 짧다."
+  ],
+  "verdicts": [
+   {
+    "number": 1,
+    "verdict": "원전에 있음",
+    "passage_id": "P0076",
+    "quote": "when he girds himself with it his strength is doubled.",
+    "reason": "메깅요르드라는 힘의 허리띠를 두르면 토르의 힘이 두 배가 된다고 나와요.",
+    "place": "Gylfaginning VIII장 「The Asas」 21절 (2)",
+    "problem": ""
+   },
+   {
+    "number": 2,
+    "verdict": "원전에 있음",
+    "passage_id": "P0076",
+    "quote": "these he cannot do without when he lays hold of the hammer’s haft.",
+    "reason": "토르는 망치 자루를 잡을 때 쇠장갑 없이는 할 수 없다고 나와요.",
+    "place": "Gylfaginning VIII장 「The Asas」 21절 (2)",
+    "problem": ""
+   },
+   {
+    "number": 3,
+    "verdict": "원전에 있음",
+    "passage_id": "P0238",
+    "quote": "but it had one fault, which was, that the handle was rather short.",
+    "reason": "묠니르의 한 가지 흠은 손잡이가 다소 짧다는 것이라고 나와요.",
+    "place": "Skáldskaparmál 「Loke’S Wager With The Dwarfs」 (5)",
+    "problem": ""
+   }
+  ],
+  "rewrite": [
+   {
+    "text": "토르는 메깅요르드라는 힘의 허리띠를 두르면 힘이 두 배가 돼요. 또 묠니르의 자루를 잡을 때는 쇠장갑이 필요해요. 묠니르는 손잡이가 다소 짧다는 흠이 있어요.",
+    "numbers": [
+     1,
+     2,
+     3
+    ]
+   }
+  ],
+  "queries": [
+   "Thor belt strength twice iron gloves Mjollnir handle short",
+   "Mjollnir hammer handle short forged Edda",
+   "Skaldskaparmal Mjollnir handle rather short shaft dwarf fly"
+  ],
+  "searches": 3,
+  "budget": 3,
+  "tokens": 7530,
+  "seconds": 12.2
+ },
+ "team_m": {
+  "문장 수": 3,
+  "정답과 같은 판정": 3,
+  "단정한 판정": 3,
+  "원문에 있는 근거": 3,
+  "틀린 단정": 0,
+  "검색 횟수": 3,
+  "토큰": 10890,
+  "걸린 시간(초)": 15.4,
+  "점검에서 걸린 것": 0,
+  "점검 전 정답": 3
+ },
+ "single_m": {
+  "문장 수": 3,
+  "정답과 같은 판정": 3,
+  "단정한 판정": 3,
+  "원문에 있는 근거": 3,
+  "틀린 단정": 0,
+  "검색 횟수": 3,
+  "토큰": 7530,
+  "걸린 시간(초)": 12.2
+ }
+}

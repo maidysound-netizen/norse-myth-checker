@@ -1,0 +1,773 @@
+{
+ "input": "treasure",
+ "turn": "2",
+ "team": {
+  "sentences": [
+   "이둔의 사과를 먹으면 늙은 신들이 다시 젊어진다.",
+   "토르는 신부로 변장하고 망치를 되찾으러 갔다.",
+   "시프의 머리카락을 몰래 자른 것은 로키다.",
+   "프레이의 배는 접어서 주머니에 넣을 수 있다.",
+   "오딘의 창 이름은 궁니르다.",
+   "묠니르에는 자격 있는 사람만 들 수 있다는 글이 새겨져 있다.",
+   "바다는 거인 이미르의 피로 만들어졌다.",
+   "이미르의 뼈로는 별을 만들었다.",
+   "첫 사람 아스크와 엠블라는 진흙으로 빚어졌다.",
+   "요르문간드는 온 세상을 둘러싸고 자기 꼬리를 물고 있다.",
+   "로키는 묶인 채 얼굴에 떨어지는 뱀의 독을 맞는 벌을 받았다.",
+   "토르와 오딘은 형제다.",
+   "티르는 싸움에서 한쪽 다리를 잃었다."
+  ],
+  "skipped": [],
+  "tasks": [
+   {
+    "title": "토르의 망치 탈환과 계보",
+    "brief": "에다에서 Thor가 망치를 되찾기 위해 벌이는 일과 Thor의 혈통·가족 관계를 찾아 문장과 맞춰 본다. Thrymr, Mjölnir, Odin을 함께 확인한다.",
+    "numbers": [
+     2,
+     12
+    ],
+    "idx": 0
+   },
+   {
+    "title": "로키와 난쟁이들의 보물",
+    "brief": "에다에서 Loki가 Sif의 머리카락 사건 뒤 난쟁이들에게서 얻게 되는 보물들의 목록과 성질을 찾아 맞춰 본다. Sif, Skíðblaðnir, Freyr, Gungnir, Odin, Mjölnir을 확인한다.",
+    "numbers": [
+     3,
+     4,
+     5,
+     6
+    ],
+    "idx": 1
+   },
+   {
+    "title": "이미르와 인간의 창조",
+    "brief": "에다의 세계 창조 대목에서 Ymir의 몸으로 만들어진 세계의 요소와 Ask, Embla의 창조 과정을 찾아 맞춰 본다.",
+    "numbers": [
+     7,
+     8,
+     9
+    ],
+    "idx": 2
+   },
+   {
+    "title": "로키의 자식들과 결박의 이야기",
+    "brief": "에다에서 Jörmungandr와 Fenrir에 관한 이야기, 그리고 Loki가 결박되어 받는 형벌의 대목을 찾아 문장과 맞춰 본다. Týr도 함께 확인한다.",
+    "numbers": [
+     10,
+     11,
+     13,
+     1
+    ],
+    "idx": 3
+   }
+  ],
+  "works": [
+   {
+    "idx": 0,
+    "title": "토르의 망치 탈환과 계보",
+    "round": 1,
+    "order": "과제: 토르의 망치 탈환과 계보\n지시: 에다에서 Thor가 망치를 되찾기 위해 벌이는 일과 Thor의 혈통·가족 관계를 찾아 문장과 맞춰 본다. Thrymr, Mjölnir, Odin을 함께 확인한다.\n\n맡은 문장\n2. 토르는 신부로 변장하고 망치를 되찾으러 갔다.\n12. 토르와 오딘은 형제다.\n\n다른 대조관이 맡은 과제: 로키와 난쟁이들의 보물, 이미르와 인간의 창조, 로키의 자식들과 결박의 이야기",
+    "items": [
+     {
+      "number": 2,
+      "verdict": "원전에 있음",
+      "passage_id": "V0570",
+      "quote": "Then bound they on Thor the bridal veil, And next the mighty Brisings’ necklace.",
+      "reason": "토르는 신부의 면사포와 목걸이를 착용하고 신부로 변장해 거인들의 집으로 갔다."
+     },
+     {
+      "number": 12,
+      "verdict": "원전과 다름",
+      "passage_id": "V0395",
+      "quote": "My name indeed shall I tell, though in danger I am, And all my race; I am Othin’s son, Meili’s brother, and Magni’s father,",
+      "reason": "원전에서는 토르가 오딘의 아들이자 메일리의 형제라고 하므로, 토르와 오딘이 형제라는 말과 다르다."
+     }
+    ],
+    "queries": [
+     "Thor bride disguise Thrymr Mjolnir hammer Odin brother",
+     "Thor disguised bride Freyja Thrym hammer Mjollnir wedding feast",
+     "Thor Odin brothers son father genealogy",
+     "Thrymskvitha Thor dress bride veil wedding Freyja Loki maid disguise"
+    ],
+    "tokens": 8809,
+    "error": ""
+   },
+   {
+    "idx": 1,
+    "title": "로키와 난쟁이들의 보물",
+    "round": 1,
+    "order": "과제: 로키와 난쟁이들의 보물\n지시: 에다에서 Loki가 Sif의 머리카락 사건 뒤 난쟁이들에게서 얻게 되는 보물들의 목록과 성질을 찾아 맞춰 본다. Sif, Skíðblaðnir, Freyr, Gungnir, Odin, Mjölnir을 확인한다.\n\n맡은 문장\n3. 시프의 머리카락을 몰래 자른 것은 로키다.\n4. 프레이의 배는 접어서 주머니에 넣을 수 있다.\n5. 오딘의 창 이름은 궁니르다.\n6. 묠니르에는 자격 있는 사람만 들 수 있다는 글이 새겨져 있다.\n\n다른 대조관이 맡은 과제: 토르의 망치 탈환과 계보, 이미르와 인간의 창조, 로키의 자식들과 결박의 이야기",
+    "items": [
+     {
+      "number": 3,
+      "verdict": "원전에 있음",
+      "passage_id": "P0234",
+      "quote": "Loke Laufey’s son had once craftily cut all the hair off Sif",
+      "reason": "산문 에다는 시프의 머리카락을 몰래 자른 이가 로키라고 말한다."
+     },
+     {
+      "number": 4,
+      "verdict": "원전에 있음",
+      "passage_id": "P0122",
+      "quote": "Frey can fold it together like a napkin and carry it in his pocket.",
+      "reason": "산문 에다는 프레이의 배 스키드블라드니르를 냅킨처럼 접어 주머니에 넣을 수 있다고 말한다."
+     },
+     {
+      "number": 5,
+      "verdict": "원전에 있음",
+      "passage_id": "P0234",
+      "quote": "the spear that Odin owned and is called Gungner.",
+      "reason": "산문 에다는 오딘의 창 이름이 궁그네르라고 명시한다."
+     },
+     {
+      "number": 6,
+      "verdict": "확인 필요",
+      "passage_id": "",
+      "quote": "",
+      "reason": "검색된 에다 대목에는 묠니르에 자격 있는 사람만 들 수 있다는 글이 새겨졌다는 내용이 나오지 않아 판정할 수 없다."
+     }
+    ],
+    "queries": [
+     "Loki cut Sif hair dwarfs Skidbladnir Freyr fold pouch",
+     "Odin spear Gungnir Mjolnir inscription worthy lift",
+     "Sif hair Loki secretly cut",
+     "Mjolnir hammer worthy inscription only worthy may lift Prose Edda Skaldskaparmal Gylfaginning",
+     "Mjolnir short handle hammer Thor Gylfaginning Skaldskaparmal"
+    ],
+    "tokens": 13435,
+    "error": ""
+   },
+   {
+    "idx": 2,
+    "title": "이미르와 인간의 창조",
+    "round": 1,
+    "order": "과제: 이미르와 인간의 창조\n지시: 에다의 세계 창조 대목에서 Ymir의 몸으로 만들어진 세계의 요소와 Ask, Embla의 창조 과정을 찾아 맞춰 본다.\n\n맡은 문장\n7. 바다는 거인 이미르의 피로 만들어졌다.\n8. 이미르의 뼈로는 별을 만들었다.\n9. 첫 사람 아스크와 엠블라는 진흙으로 빚어졌다.\n\n다른 대조관이 맡은 과제: 토르의 망치 탈환과 계보, 로키와 난쟁이들의 보물, 로키의 자식들과 결박의 이야기",
+    "items": [
+     {
+      "number": 7,
+      "verdict": "원전에 있음",
+      "passage_id": "P0046",
+      "quote": "Of his blood they made the seas and lakes;",
+      "reason": "산문 에다에서는 이미르의 피로 바다와 호수를 만들었다고 나온다."
+     },
+     {
+      "number": 8,
+      "verdict": "원전과 다름",
+      "passage_id": "P0046",
+      "quote": "Of his blood they made the seas and lakes; of his flesh the earth was made, but of his bones the rocks;",
+      "reason": "에다에서는 이미르의 뼈로 별이 아니라 바위가 만들어졌다고 한다."
+     },
+     {
+      "number": 9,
+      "verdict": "원전과 다름",
+      "passage_id": "P0049",
+      "quote": "As Bor’s sons went along the sea-strand, they found two trees. These trees they took up and made men of them.",
+      "reason": "에다에서는 아스크와 엠블라를 진흙으로 빚은 것이 아니라 바닷가에서 찾은 두 나무로 만들었다고 한다."
+     }
+    ],
+    "queries": [
+     "Ymir blood sea bones stars Ask Embla clay mud creation",
+     "Ask Embla Odin Hoenir Lodur breath shape life trees stones clay mud Völuspa Gylfaginning"
+    ],
+    "tokens": 4548,
+    "error": ""
+   },
+   {
+    "idx": 3,
+    "title": "로키의 자식들과 결박의 이야기",
+    "round": 1,
+    "order": "과제: 로키의 자식들과 결박의 이야기\n지시: 에다에서 Jörmungandr와 Fenrir에 관한 이야기, 그리고 Loki가 결박되어 받는 형벌의 대목을 찾아 문장과 맞춰 본다. Týr도 함께 확인한다.\n\n맡은 문장\n10. 요르문간드는 온 세상을 둘러싸고 자기 꼬리를 물고 있다.\n11. 로키는 묶인 채 얼굴에 떨어지는 뱀의 독을 맞는 벌을 받았다.\n13. 티르는 싸움에서 한쪽 다리를 잃었다.\n1. 이둔의 사과를 먹으면 늙은 신들이 다시 젊어진다.\n\n다른 대조관이 맡은 과제: 토르의 망치 탈환과 계보, 로키와 난쟁이들의 보물, 이미르와 인간의 창조",
+    "items": [
+     {
+      "number": 10,
+      "verdict": "원전에 있음",
+      "passage_id": "P0093",
+      "quote": "There waxed the serpent so that he lies in the midst of the ocean, surrounds all the earth, and bites his own tail.",
+      "reason": "요르문간드는 바다 한가운데서 온 땅을 둘러싸고 자기 꼬리를 문다고 나온다."
+     },
+     {
+      "number": 11,
+      "verdict": "원전에 있음",
+      "passage_id": "P0167",
+      "quote": "Skade took a serpent and fastened up over him, so that the venom should drop from the serpent into his face.",
+      "reason": "로키는 결박된 채 위에 매달린 뱀의 독이 얼굴에 떨어지는 형벌을 받는다."
+     },
+     {
+      "number": 13,
+      "verdict": "원전과 다름",
+      "passage_id": "P0083",
+      "quote": "But when the asas would not loose the Fenris-wolf, he bit Tyr’s hand off at the place of the wolf’s joint (the wrist; Icel. úlfliðr).",
+      "reason": "티르는 싸움에서 다리를 잃은 것이 아니라 펜리르에게 손을 물려 한 손을 잃는다."
+     },
+     {
+      "number": 1,
+      "verdict": "원전에 있음",
+      "passage_id": "P0084",
+      "quote": "She keeps in a box those apples of which the gods eat when they grow old, and then they become young again,",
+      "reason": "이둔은 신들이 늙었을 때 먹으면 다시 젊어지는 사과를 보관한다."
+     }
+    ],
+    "queries": [
+     "Jormungandr world encircles itself tail Fenrir Loki bound serpent venom face punishment",
+     "Tyr loses hand Fenrir wolf",
+     "Idunn apples gods youth grow old young",
+     "Loki bound serpent venom Sigyn face"
+    ],
+    "tokens": 5275,
+    "error": ""
+   },
+   {
+    "idx": 1,
+    "title": "로키와 난쟁이들의 보물",
+    "round": 2,
+    "order": "과제: 로키와 난쟁이들의 보물\n지시: 에다에서 Loki가 Sif의 머리카락 사건 뒤 난쟁이들에게서 얻게 되는 보물들의 목록과 성질을 찾아 맞춰 본다. Sif, Skíðblaðnir, Freyr, Gungnir, Odin, Mjölnir을 확인한다.\n\n맡은 문장\n6. 묠니르에는 자격 있는 사람만 들 수 있다는 글이 새겨져 있다.\n\n다른 대조관이 맡은 과제: 토르의 망치 탈환과 계보, 이미르와 인간의 창조, 로키의 자식들과 결박의 이야기\n\n두 번째로 맡는 일이다. 아래를 보고 다시 찾는다.\n6번: 근거를 찾지 못했다. 다른 낱말로 한 번 더 찾는다\n이미 써 본 검색어: Loki cut Sif hair dwarfs Skidbladnir Freyr fold pouch / Odin spear Gungnir Mjolnir inscription worthy lift / Sif hair Loki secretly cut / Mjolnir hammer worthy inscription only worthy may lift Prose Edda Skaldskaparmal Gylfaginning / Mjolnir short handle hammer Thor Gylfaginning Skaldskaparmal",
+    "items": [
+     {
+      "number": 6,
+      "verdict": "확인 필요",
+      "passage_id": "",
+      "quote": "",
+      "reason": "검색한 에다 대목에서는 묠니르가 망치로 쓰이고 토르가 휘두른다는 내용은 나오지만, 자격 있는 사람만 들 수 있다는 글이나 새김은 확인되지 않는다."
+     }
+    ],
+    "queries": [
+     "Mjolnir inscription whoever lifts hammer worthy hand",
+     "Mjolnir hammer lift hand inscription Prose Edda"
+    ],
+    "tokens": 3931,
+    "error": ""
+   }
+  ],
+  "problems": [],
+  "verdicts": [
+   {
+    "number": 1,
+    "verdict": "원전에 있음",
+    "passage_id": "P0084",
+    "quote": "She keeps in a box those apples of which the gods eat when they grow old, and then they become young again,",
+    "reason": "이둔은 신들이 늙었을 때 먹으면 다시 젊어지는 사과를 보관한다.",
+    "round": 1,
+    "worker": 4,
+    "place": "Gylfaginning VIII장 「The Asas」 26절",
+    "book": "산문 에다"
+   },
+   {
+    "number": 2,
+    "verdict": "원전에 있음",
+    "passage_id": "V0570",
+    "quote": "Then bound they on Thor the bridal veil, And next the mighty Brisings’ necklace.",
+    "reason": "토르는 신부의 면사포와 목걸이를 착용하고 신부로 변장해 거인들의 집으로 갔다.",
+    "round": 1,
+    "worker": 1,
+    "place": "Thrymskvitha 18연",
+    "book": "운문 에다"
+   },
+   {
+    "number": 3,
+    "verdict": "원전에 있음",
+    "passage_id": "P0234",
+    "quote": "Loke Laufey’s son had once craftily cut all the hair off Sif",
+    "reason": "산문 에다는 시프의 머리카락을 몰래 자른 이가 로키라고 말한다.",
+    "round": 1,
+    "worker": 2,
+    "place": "Skáldskaparmál 「Loke’S Wager With The Dwarfs」",
+    "book": "산문 에다"
+   },
+   {
+    "number": 4,
+    "verdict": "원전에 있음",
+    "passage_id": "P0122",
+    "quote": "Frey can fold it together like a napkin and carry it in his pocket.",
+    "reason": "산문 에다는 프레이의 배 스키드블라드니르를 냅킨처럼 접어 주머니에 넣을 수 있다고 말한다.",
+    "round": 1,
+    "worker": 2,
+    "place": "Gylfaginning XIII장 「Odin’S Horse And Frey’S Ship」 44절",
+    "book": "산문 에다"
+   },
+   {
+    "number": 5,
+    "verdict": "원전에 있음",
+    "passage_id": "P0234",
+    "quote": "the spear that Odin owned and is called Gungner.",
+    "reason": "산문 에다는 오딘의 창 이름이 궁그네르라고 명시한다.",
+    "round": 1,
+    "worker": 2,
+    "place": "Skáldskaparmál 「Loke’S Wager With The Dwarfs」",
+    "book": "산문 에다"
+   },
+   {
+    "number": 6,
+    "verdict": "확인 필요",
+    "passage_id": "",
+    "quote": "",
+    "reason": "검색한 에다 대목에서는 묠니르가 망치로 쓰이고 토르가 휘두른다는 내용은 나오지만, 자격 있는 사람만 들 수 있다는 글이나 새김은 확인되지 않는다.",
+    "round": 2,
+    "worker": 2,
+    "place": "",
+    "book": ""
+   },
+   {
+    "number": 7,
+    "verdict": "원전에 있음",
+    "passage_id": "P0046",
+    "quote": "Of his blood they made the seas and lakes;",
+    "reason": "산문 에다에서는 이미르의 피로 바다와 호수를 만들었다고 나온다.",
+    "round": 1,
+    "worker": 3,
+    "place": "Gylfaginning IV장 「The Creation Of The World」 8절",
+    "book": "산문 에다"
+   },
+   {
+    "number": 8,
+    "verdict": "원전과 다름",
+    "passage_id": "P0046",
+    "quote": "Of his blood they made the seas and lakes; of his flesh the earth was made, but of his bones the rocks;",
+    "reason": "에다에서는 이미르의 뼈로 별이 아니라 바위가 만들어졌다고 한다.",
+    "round": 1,
+    "worker": 3,
+    "place": "Gylfaginning IV장 「The Creation Of The World」 8절",
+    "book": "산문 에다"
+   },
+   {
+    "number": 9,
+    "verdict": "원전과 다름",
+    "passage_id": "P0049",
+    "quote": "As Bor’s sons went along the sea-strand, they found two trees. These trees they took up and made men of them.",
+    "reason": "에다에서는 아스크와 엠블라를 진흙으로 빚은 것이 아니라 바닷가에서 찾은 두 나무로 만들었다고 한다.",
+    "round": 1,
+    "worker": 3,
+    "place": "Gylfaginning V장 「The Creation--(Continued.)」 9절",
+    "book": "산문 에다"
+   },
+   {
+    "number": 10,
+    "verdict": "원전에 있음",
+    "passage_id": "P0093",
+    "quote": "There waxed the serpent so that he lies in the midst of the ocean, surrounds all the earth, and bites his own tail.",
+    "reason": "요르문간드는 바다 한가운데서 온 땅을 둘러싸고 자기 꼬리를 문다고 나온다.",
+    "round": 1,
+    "worker": 4,
+    "place": "Gylfaginning IX장 「Loke And His Offspring」 34절",
+    "book": "산문 에다"
+   },
+   {
+    "number": 11,
+    "verdict": "원전에 있음",
+    "passage_id": "P0167",
+    "quote": "Skade took a serpent and fastened up over him, so that the venom should drop from the serpent into his face.",
+    "reason": "로키는 결박된 채 위에 매달린 뱀의 독이 얼굴에 떨어지는 형벌을 받는다.",
+    "round": 1,
+    "worker": 4,
+    "place": "Gylfaginning XV장 「The Death Of Balder」 54절 (4)",
+    "book": "산문 에다"
+   },
+   {
+    "number": 12,
+    "verdict": "원전과 다름",
+    "passage_id": "V0395",
+    "quote": "My name indeed shall I tell, though in danger I am, And all my race; I am Othin’s son, Meili’s brother, and Magni’s father,",
+    "reason": "원전에서는 토르가 오딘의 아들이자 메일리의 형제라고 하므로, 토르와 오딘이 형제라는 말과 다르다.",
+    "round": 1,
+    "worker": 1,
+    "place": "Harbarthsljoth 9연",
+    "book": "운문 에다"
+   },
+   {
+    "number": 13,
+    "verdict": "원전과 다름",
+    "passage_id": "P0083",
+    "quote": "But when the asas would not loose the Fenris-wolf, he bit Tyr’s hand off at the place of the wolf’s joint (the wrist; Icel. úlfliðr).",
+    "reason": "티르는 싸움에서 다리를 잃은 것이 아니라 펜리르에게 손을 물려 한 손을 잃는다.",
+    "round": 1,
+    "worker": 4,
+    "place": "Gylfaginning VIII장 「The Asas」 25절 (2)",
+    "book": "산문 에다"
+   }
+  ],
+  "rewrite": [
+   {
+    "text": "이둔은 신들이 늙었을 때 먹으면 다시 젊어지는 사과를 보관해요.",
+    "numbers": [
+     1
+    ]
+   },
+   {
+    "text": "토르는 신부의 면사포와 목걸이를 하고 신부로 변장해 거인들의 집으로 갔어요.",
+    "numbers": [
+     2
+    ]
+   },
+   {
+    "text": "시프의 머리카락을 몰래 자른 것은 로키예요.",
+    "numbers": [
+     3
+    ]
+   },
+   {
+    "text": "프레이의 배 스키드블라드니르는 냅킨처럼 접어 주머니에 넣을 수 있어요.",
+    "numbers": [
+     4
+    ]
+   },
+   {
+    "text": "오딘의 창 이름은 궁그네르예요.",
+    "numbers": [
+     5
+    ]
+   },
+   {
+    "text": "바다와 호수는 거인 이미르의 피로 만들어졌어요.",
+    "numbers": [
+     7
+    ]
+   },
+   {
+    "text": "이미르의 뼈로는 바위가 만들어졌어요.",
+    "numbers": [
+     8
+    ]
+   },
+   {
+    "text": "첫 사람 아스크와 엠블라는 바닷가에서 찾은 두 나무로 만들어졌어요.",
+    "numbers": [
+     9
+    ]
+   },
+   {
+    "text": "요르문간드는 바다 한가운데서 온 땅을 둘러싸고 자기 꼬리를 물고 있어요.",
+    "numbers": [
+     10
+    ]
+   },
+   {
+    "text": "로키는 묶인 채 위에 매달린 뱀의 독이 얼굴에 떨어지는 벌을 받았어요.",
+    "numbers": [
+     11
+    ]
+   },
+   {
+    "text": "토르는 오딘의 아들이며 메일리의 형제예요.",
+    "numbers": [
+     12
+    ]
+   },
+   {
+    "text": "티르는 펜리르에게 손을 물려 한 손을 잃었어요.",
+    "numbers": [
+     13
+    ]
+   }
+  ],
+  "times": [
+   {
+    "name": "기획",
+    "begin": 0.0,
+    "end": 17.2
+   },
+   {
+    "name": "대조관 1",
+    "begin": 17.2,
+    "end": 31.2,
+    "title": "토르의 망치 탈환과 계보",
+    "round": 1
+   },
+   {
+    "name": "대조관 2",
+    "begin": 17.2,
+    "end": 31.1,
+    "title": "로키와 난쟁이들의 보물",
+    "round": 1
+   },
+   {
+    "name": "대조관 3",
+    "begin": 17.2,
+    "end": 26.3,
+    "title": "이미르와 인간의 창조",
+    "round": 1
+   },
+   {
+    "name": "대조관 4",
+    "begin": 17.2,
+    "end": 25.2,
+    "title": "로키의 자식들과 결박의 이야기",
+    "round": 1
+   },
+   {
+    "name": "점검",
+    "begin": 31.2,
+    "end": 38.0,
+    "round": 1
+   },
+   {
+    "name": "대조관 2",
+    "begin": 38.0,
+    "end": 45.5,
+    "title": "로키와 난쟁이들의 보물",
+    "round": 2
+   },
+   {
+    "name": "점검",
+    "begin": 45.5,
+    "end": 45.5,
+    "round": 2
+   },
+   {
+    "name": "종합",
+    "begin": 45.5,
+    "end": 49.4
+   }
+  ],
+  "lead_tokens": 10924,
+  "searches": 17,
+  "tokens": 46922,
+  "seconds": 49.4
+ },
+ "single": {
+  "sentences": [
+   "이둔의 사과를 먹으면 늙은 신들이 다시 젊어진다.",
+   "토르는 신부로 변장하고 망치를 되찾으러 갔다.",
+   "시프의 머리카락을 몰래 자른 것은 로키다.",
+   "프레이의 배는 접어서 주머니에 넣을 수 있다.",
+   "오딘의 창 이름은 궁니르다.",
+   "묠니르에는 자격 있는 사람만 들 수 있다는 글이 새겨져 있다.",
+   "바다는 거인 이미르의 피로 만들어졌다.",
+   "이미르의 뼈로는 별을 만들었다.",
+   "첫 사람 아스크와 엠블라는 진흙으로 빚어졌다.",
+   "요르문간드는 온 세상을 둘러싸고 자기 꼬리를 물고 있다.",
+   "로키는 묶인 채 얼굴에 떨어지는 뱀의 독을 맞는 벌을 받았다.",
+   "토르와 오딘은 형제다.",
+   "티르는 싸움에서 한쪽 다리를 잃었다."
+  ],
+  "verdicts": [
+   {
+    "number": 1,
+    "verdict": "원전에 있음",
+    "passage_id": "P0084",
+    "quote": "those apples of which the gods eat when they grow old, and then they become young again",
+    "reason": "이둔의 사과를 늙은 신들이 먹으면 다시 젊어진다고 나옵니다.",
+    "place": "Gylfaginning VIII장 「The Asas」 26절",
+    "problem": ""
+   },
+   {
+    "number": 2,
+    "verdict": "원전에 있음",
+    "passage_id": "V0570",
+    "quote": "Then bound they on Thor the bridal veil, And next the mighty Brisings’ necklace.",
+    "reason": "토르가 신부의 베일과 목걸이를 착용하고 망치를 되찾는 이야기가 나옵니다.",
+    "place": "Thrymskvitha 18연",
+    "problem": ""
+   },
+   {
+    "number": 3,
+    "verdict": "원전에 있음",
+    "passage_id": "P0234",
+    "quote": "Loke Laufey’s son had once craftily cut all the hair off Sif;",
+    "reason": "로키가 꾀를 써서 시프의 머리카락을 모두 잘랐다고 나옵니다.",
+    "place": "Skáldskaparmál 「Loke’S Wager With The Dwarfs」",
+    "problem": ""
+   },
+   {
+    "number": 4,
+    "verdict": "원전에 있음",
+    "passage_id": "P0122",
+    "quote": "Frey can fold it together like a napkin and carry it in his pocket.",
+    "reason": "프레이가 배를 접어 주머니에 넣고 다닐 수 있다고 나옵니다.",
+    "place": "Gylfaginning XIII장 「Odin’S Horse And Frey’S Ship」 44절",
+    "problem": ""
+   },
+   {
+    "number": 5,
+    "verdict": "원전에 있음",
+    "passage_id": "P0234",
+    "quote": "the spear that Odin owned and is called Gungner.",
+    "reason": "오딘의 창은 궁니르라고 나옵니다.",
+    "place": "Skáldskaparmál 「Loke’S Wager With The Dwarfs」",
+    "problem": ""
+   },
+   {
+    "number": 6,
+    "verdict": "확인 필요",
+    "passage_id": "",
+    "quote": "",
+    "reason": "검색한 에다 대목에서는 묠니르에 자격 있는 사람만 들 수 있다는 글이 새겨졌다는 내용을 찾지 못했습니다.",
+    "place": "",
+    "problem": ""
+   },
+   {
+    "number": 7,
+    "verdict": "원전에 있음",
+    "passage_id": "V0327",
+    "quote": "And the ocean out of his blood; Of his bones the hills,",
+    "reason": "바다는 이미르의 피로 만들었다고 나옵니다.",
+    "place": "Grimnismol 40연",
+    "problem": ""
+   },
+   {
+    "number": 8,
+    "verdict": "원전과 다름",
+    "passage_id": "V0327",
+    "quote": "Of his bones the hills, of his hair the trees,",
+    "reason": "이미르의 뼈로 만든 것은 별이 아니라 언덕이라고 나옵니다.",
+    "place": "Grimnismol 40연",
+    "problem": ""
+   },
+   {
+    "number": 9,
+    "verdict": "원전과 다름",
+    "passage_id": "P0049",
+    "quote": "they found two trees. These trees they took up and made men of them.",
+    "reason": "아스크와 엠블라는 진흙이 아니라 바닷가에서 찾은 두 나무로 만들었다고 나옵니다.",
+    "place": "Gylfaginning V장 「The Creation--(Continued.)」 9절",
+    "problem": ""
+   },
+   {
+    "number": 10,
+    "verdict": "원전에 있음",
+    "passage_id": "P0093",
+    "quote": "surrounds all the earth, and bites his own tail.",
+    "reason": "요르문간드가 땅 전체를 둘러싸고 자기 꼬리를 문다고 나옵니다.",
+    "place": "Gylfaginning IX장 「Loke And His Offspring」 34절",
+    "problem": ""
+   },
+   {
+    "number": 11,
+    "verdict": "원전에 있음",
+    "passage_id": "P0167",
+    "quote": "the venom should drop from the serpent into his face.",
+    "reason": "로키는 바위들에 묶이고, 뱀의 독이 얼굴로 떨어지는 벌을 받습니다.",
+    "place": "Gylfaginning XV장 「The Death Of Balder」 54절 (4)",
+    "problem": ""
+   },
+   {
+    "number": 12,
+    "verdict": "원전과 다름",
+    "passage_id": "V0395",
+    "quote": "I am Othin’s son, Meili’s brother, and Magni’s father,",
+    "reason": "토르는 오딘의 아들이며 메일리의 형제라고 말하므로, 오딘과 형제라고 하지는 않습니다.",
+    "place": "Harbarthsljoth 9연",
+    "problem": ""
+   },
+   {
+    "number": 13,
+    "verdict": "원전과 다름",
+    "passage_id": "P0083",
+    "quote": "he bit Tyr’s hand off at the place of the wolf’s joint",
+    "reason": "티르는 싸움에서 다리를 잃은 것이 아니라 펜리르에게 손을 잃었다고 나옵니다.",
+    "place": "Gylfaginning VIII장 「The Asas」 25절 (2)",
+    "problem": ""
+   }
+  ],
+  "rewrite": [
+   {
+    "text": "이둔의 사과를 늙은 신들이 먹으면 다시 젊어져요.",
+    "numbers": [
+     1
+    ]
+   },
+   {
+    "text": "토르는 신부의 베일과 브리싱가멘 목걸이를 걸치고 망치를 되찾으러 갔어요.",
+    "numbers": [
+     2
+    ]
+   },
+   {
+    "text": "로키는 꾀를 써서 시프의 머리카락을 모두 잘랐어요.",
+    "numbers": [
+     3
+    ]
+   },
+   {
+    "text": "프레이의 배 스키드블라드니르는 냅킨처럼 접어서 주머니에 넣을 수 있어요.",
+    "numbers": [
+     4
+    ]
+   },
+   {
+    "text": "오딘의 창은 궁니르예요.",
+    "numbers": [
+     5
+    ]
+   },
+   {
+    "text": "바다는 이미르의 피로 만들었고, 그의 뼈로는 언덕을 만들었어요.",
+    "numbers": [
+     7,
+     8
+    ]
+   },
+   {
+    "text": "아스크와 엠블라는 바닷가에서 찾은 두 나무로 만들었어요.",
+    "numbers": [
+     9
+    ]
+   },
+   {
+    "text": "요르문간드는 온 땅을 둘러싸고 자기 꼬리를 물고 있어요.",
+    "numbers": [
+     10
+    ]
+   },
+   {
+    "text": "로키는 바위들에 묶인 채 뱀의 독이 얼굴에 떨어지는 벌을 받았어요.",
+    "numbers": [
+     11
+    ]
+   },
+   {
+    "text": "토르는 오딘의 아들이며 메일리의 형제예요.",
+    "numbers": [
+     12
+    ]
+   },
+   {
+    "text": "티르는 펜리르에게 손을 잃었어요.",
+    "numbers": [
+     13
+    ]
+   }
+  ],
+  "queries": [
+   "Idunn apples old gods young",
+   "Thor bride Hammer Thrym",
+   "Loki cut Sif hair",
+   "Freyr ship Skidbladnir fold pocket",
+   "Odin spear Gungnir",
+   "Mjollnir worthy inscription lift",
+   "Ymir blood sea bones stars",
+   "Ask Embla mud trees first humans",
+   "Jormungandr world serpent tail",
+   "Loki bound snake venom face Sigyn",
+   "Thor Odin brothers father",
+   "Tyr lost hand Fenrir battle leg",
+   "Thrymskvitha Thor dressed bride Freyja disguise hammer",
+   "Gylfaginning Mjollnir hammer properties Thor inscription worthy",
+   "Thrymskvitha \"Thor\" \"bride\" \"veil\""
+  ],
+  "searches": 15,
+  "budget": 17,
+  "tokens": 31137,
+  "seconds": 27.6
+ },
+ "team_m": {
+  "문장 수": 13,
+  "정답과 같은 판정": 13,
+  "단정한 판정": 12,
+  "원문에 있는 근거": 12,
+  "틀린 단정": 0,
+  "검색 횟수": 17,
+  "토큰": 46922,
+  "걸린 시간(초)": 49.4,
+  "점검에서 걸린 것": 0,
+  "점검 전 정답": 13
+ },
+ "single_m": {
+  "문장 수": 13,
+  "정답과 같은 판정": 13,
+  "단정한 판정": 12,
+  "원문에 있는 근거": 12,
+  "틀린 단정": 0,
+  "검색 횟수": 15,
+  "토큰": 31137,
+  "걸린 시간(초)": 27.6
+ }
+}

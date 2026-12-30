@@ -1,0 +1,865 @@
+{
+ "input": "game",
+ "turn": "1",
+ "team": {
+  "sentences": [
+   "이그드라실은 커다란 물푸레나무다.",
+   "프레이야는 전쟁터에서 죽은 사람의 절반을 데려간다.",
+   "발할라의 전사들은 날마다 싸우고 다시 함께 앉아 마신다.",
+   "헬은 불길이 타오르는 뜨거운 지옥이다.",
+   "펜리르는 티르의 손을 물어 잘랐다.",
+   "거대한 뱀 요르문간드를 죽인 것은 오딘이다.",
+   "발드르는 겨우살이에 맞아 죽었다.",
+   "그 겨우살이를 직접 던진 것은 로키다.",
+   "로키는 암말로 변해 슬레이프니르를 낳았다.",
+   "오딘은 룬을 얻으려고 아홉 밤 동안 나무에 매달렸다.",
+   "오딘의 까마귀 두 마리는 후긴과 무닌이다.",
+   "룬 점에 쓰는 빈 룬은 오딘의 룬이라고 불린다.",
+   "발키리는 등에 날개가 달린 여전사다.",
+   "라그나로크가 끝나면 세상에는 아무것도 남지 않는다."
+  ],
+  "skipped": [],
+  "tasks": [
+   {
+    "title": "오딘과 세계수·룬",
+    "brief": "에다에서 Yggdrasil, Odin의 나무 매달림과 룬 획득, Huginn and Muninn, rune에 관한 대목을 찾아 대조한다.",
+    "numbers": [
+     1,
+     10,
+     11,
+     12
+    ],
+    "idx": 0
+   },
+   {
+    "title": "전사자의 사후 세계와 발키리",
+    "brief": "에다에서 Freyja의 전사자 몫, Valhalla와 Einherjar의 일상, Hel의 영역, valkyrjur의 역할과 묘사를 찾아 대조한다.",
+    "numbers": [
+     2,
+     3,
+     4,
+     13
+    ],
+    "idx": 1
+   },
+   {
+    "title": "로키·펜리르와 발드르의 죽음",
+    "brief": "에다에서 Fenrir와 Týr의 이야기, Loki의 변신과 Sleipnir의 출생, Baldr의 죽음 및 mistletoe와 관련된 대목을 찾아 대조한다.",
+    "numbers": [
+     5,
+     7,
+     8,
+     9
+    ],
+    "idx": 2
+   },
+   {
+    "title": "요르문간드와 라그나로크 이후",
+    "brief": "에다에서 Jörmungandr의 최후와 Ragnarök의 전개 및 그 뒤의 세계에 관한 대목을 찾아 대조한다.",
+    "numbers": [
+     6,
+     14
+    ],
+    "idx": 3
+   }
+  ],
+  "works": [
+   {
+    "idx": 0,
+    "title": "오딘과 세계수·룬",
+    "round": 1,
+    "order": "과제: 오딘과 세계수·룬\n지시: 에다에서 Yggdrasil, Odin의 나무 매달림과 룬 획득, Huginn and Muninn, rune에 관한 대목을 찾아 대조한다.\n\n맡은 문장\n1. 이그드라실은 커다란 물푸레나무다.\n10. 오딘은 룬을 얻으려고 아홉 밤 동안 나무에 매달렸다.\n11. 오딘의 까마귀 두 마리는 후긴과 무닌이다.\n12. 룬 점에 쓰는 빈 룬은 오딘의 룬이라고 불린다.\n\n다른 대조관이 맡은 과제: 전사자의 사후 세계와 발키리, 로키·펜리르와 발드르의 죽음, 요르문간드와 라그나로크 이후",
+    "items": [
+     {
+      "number": 1,
+      "verdict": "원전에 있음",
+      "passage_id": "V0019",
+      "quote": "An ash I know, Yggdrasil its name, With water white is the great tree wet;",
+      "reason": "볼뤼스파는 이그드라실을 물푸레나무라고 부른다."
+     },
+     {
+      "number": 10,
+      "verdict": "원전에 있음",
+      "passage_id": "V0206",
+      "quote": "I took up the runes, shrieking I took them, And forthwith back I fell.",
+      "reason": "하바말에서 오딘은 나무에 매달린 뒤 룬을 취했다고 말하며, 바로 앞 연에서는 아홉 밤 동안 매달렸다고 한다."
+     },
+     {
+      "number": 11,
+      "verdict": "원전에 있음",
+      "passage_id": "P0111",
+      "quote": "Their names are Hugin and Munin.",
+      "reason": "길피의 속임수는 오딘의 두 까마귀 이름을 후긴과 무닌이라고 명시한다."
+     },
+     {
+      "number": 12,
+      "verdict": "확인 필요",
+      "passage_id": "",
+      "quote": "",
+      "reason": "검색된 에다 대목에는 여러 종류의 룬은 나오지만 빈 룬을 오딘의 룬이라고 부른다는 내용은 확인되지 않는다."
+     }
+    ],
+    "queries": [
+     "Yggdrasil ash tree Odin hung nine nights runes",
+     "Huginn Muninn Odin ravens blank rune Odin rune",
+     "Odin runes hung tree nine nights sacrifice himself runes blank rune empty rune",
+     "Havamal Odin took up runes tree nine nights runes I took"
+    ],
+    "tokens": 8104,
+    "error": ""
+   },
+   {
+    "idx": 1,
+    "title": "전사자의 사후 세계와 발키리",
+    "round": 1,
+    "order": "과제: 전사자의 사후 세계와 발키리\n지시: 에다에서 Freyja의 전사자 몫, Valhalla와 Einherjar의 일상, Hel의 영역, valkyrjur의 역할과 묘사를 찾아 대조한다.\n\n맡은 문장\n2. 프레이야는 전쟁터에서 죽은 사람의 절반을 데려간다.\n3. 발할라의 전사들은 날마다 싸우고 다시 함께 앉아 마신다.\n4. 헬은 불길이 타오르는 뜨거운 지옥이다.\n13. 발키리는 등에 날개가 달린 여전사다.\n\n다른 대조관이 맡은 과제: 오딘과 세계수·룬, 로키·펜리르와 발드르의 죽음, 요르문간드와 라그나로크 이후",
+    "items": [
+     {
+      "number": 2,
+      "verdict": "원전에 있음",
+      "passage_id": "P0080",
+      "quote": "when she rides to the battle, one half of the slain belong to her, and the other half to Odin.",
+      "reason": "산문 에다는 프레이야가 전장에 가면 전사자의 절반을 받고 나머지 절반은 오딘이 받는다고 말한다."
+     },
+     {
+      "number": 3,
+      "verdict": "원전에 있음",
+      "passage_id": "P0115",
+      "quote": "Toward breakfast-time they ride home to Valhal and sit down to drink.",
+      "reason": "산문 에다는 에인헤랴르가 매일 아침 싸우고 죽인 뒤 발할라로 돌아와 함께 마신다고 말한다."
+     },
+     {
+      "number": 4,
+      "verdict": "확인 필요",
+      "passage_id": "",
+      "quote": "",
+      "reason": "검색된 대목에서는 헬로 가는 길이 어둡다고만 하며 헬이 불타는 뜨거운 지옥이라는 내용은 확인되지 않는다."
+     },
+     {
+      "number": 13,
+      "verdict": "확인 필요",
+      "passage_id": "",
+      "quote": "",
+      "reason": "검색된 대목에서는 발키리를 방패를 들고 말을 타는 헤르얀의 처녀들이라고 하지만 등에 날개가 달렸다는 묘사는 확인되지 않는다."
+     }
+    ],
+    "queries": [
+     "Freyja half slain warriors battle dead",
+     "Valhalla einherjar fight every day feast drink",
+     "Hel realm fire burning hot hell",
+     "valkyries women wings back description",
+     "Hel realm dead Gylfaginning cold dark flames",
+     "valkyries ride horse shield maidens wings woman"
+    ],
+    "tokens": 8844,
+    "error": ""
+   },
+   {
+    "idx": 2,
+    "title": "로키·펜리르와 발드르의 죽음",
+    "round": 1,
+    "order": "과제: 로키·펜리르와 발드르의 죽음\n지시: 에다에서 Fenrir와 Týr의 이야기, Loki의 변신과 Sleipnir의 출생, Baldr의 죽음 및 mistletoe와 관련된 대목을 찾아 대조한다.\n\n맡은 문장\n5. 펜리르는 티르의 손을 물어 잘랐다.\n7. 발드르는 겨우살이에 맞아 죽었다.\n8. 그 겨우살이를 직접 던진 것은 로키다.\n9. 로키는 암말로 변해 슬레이프니르를 낳았다.\n\n다른 대조관이 맡은 과제: 오딘과 세계수·룬, 전사자의 사후 세계와 발키리, 요르문간드와 라그나로크 이후",
+    "items": [
+     {
+      "number": 5,
+      "verdict": "원전에 있음",
+      "passage_id": "P0083",
+      "quote": "But when the asas would not loose the Fenris-wolf, he bit Tyr’s hand off at the place of the wolf’s joint (the wrist; Icel. úlfliðr).",
+      "reason": "펜리르가 풀려나지 않자 티르의 손을 물어 잘랐다고 원전에 나온다."
+     },
+     {
+      "number": 7,
+      "verdict": "원전에 있음",
+      "passage_id": "P0156",
+      "quote": "Hoder took the mistletoe and shot at Balder under the guidance of Loke. The dart pierced him and he fell dead to the ground.",
+      "reason": "호드르가 로키의 안내로 겨우살이를 쏘았고 그 화살이 발드르를 꿰뚫어 죽였다고 나온다."
+     },
+     {
+      "number": 8,
+      "verdict": "원전과 다름",
+      "passage_id": "P0156",
+      "quote": "Hoder took the mistletoe and shot at Balder under the guidance of Loke.",
+      "reason": "겨우살이를 직접 던지거나 쏜 이는 로키가 아니라 호드르이고, 로키는 그를 안내했다."
+     },
+     {
+      "number": 9,
+      "verdict": "확인 필요",
+      "passage_id": "",
+      "quote": "",
+      "reason": "검색된 원문에는 로키와 스바딜파리 사이에서 슬레이프니르가 나왔다는 내용은 있지만, 로키가 암말로 변해 직접 낳았다는 전체 내용은 확인되지 않는다."
+     }
+    ],
+    "queries": [
+     "Fenrir Tyr hand bit off",
+     "Baldr mistletoe Loki threw",
+     "Loki mare Sleipnir birth",
+     "Loki changed himself into a mare Sleipnir gave birth Svathilfari",
+     "Sleipner mare eight legs Loki Svathilfari"
+    ],
+    "tokens": 12580,
+    "error": ""
+   },
+   {
+    "idx": 3,
+    "title": "요르문간드와 라그나로크 이후",
+    "round": 1,
+    "order": "과제: 요르문간드와 라그나로크 이후\n지시: 에다에서 Jörmungandr의 최후와 Ragnarök의 전개 및 그 뒤의 세계에 관한 대목을 찾아 대조한다.\n\n맡은 문장\n6. 거대한 뱀 요르문간드를 죽인 것은 오딘이다.\n14. 라그나로크가 끝나면 세상에는 아무것도 남지 않는다.\n\n다른 대조관이 맡은 과제: 오딘과 세계수·룬, 전사자의 사후 세계와 발키리, 로키·펜리르와 발드르의 죽음",
+    "items": [
+     {
+      "number": 6,
+      "verdict": "원전과 다름",
+      "passage_id": "P0173",
+      "quote": "Thor gets great renown by slaying the Midgard-serpent, but retreats only nine paces when he falls to the earth dead",
+      "reason": "요르문간드를 죽이는 이는 오딘이 아니라 토르이며, 토르는 뱀의 독으로 죽는다."
+     },
+     {
+      "number": 14,
+      "verdict": "원전과 다름",
+      "passage_id": "P0178",
+      "quote": "The earth rises again from the sea, and is green and fair. The fields unsown produce their harvests.",
+      "reason": "라그나로크 뒤에는 아무것도 남지 않는 것이 아니라 땅이 바다에서 다시 솟고 신들과 생존자들이 남는다."
+     }
+    ],
+    "queries": [
+     "Jormungand Thor kills Midgard serpent Ragnarok venom",
+     "Ragnarok after world survives sea rises sun daughter Lif Lifthrasir new world",
+     "Ragnarok earth rises green sea gods return Vidar Vali Modi Magni Gimle"
+    ],
+    "tokens": 6985,
+    "error": ""
+   },
+   {
+    "idx": 0,
+    "title": "오딘과 세계수·룬",
+    "round": 2,
+    "order": "과제: 오딘과 세계수·룬\n지시: 에다에서 Yggdrasil, Odin의 나무 매달림과 룬 획득, Huginn and Muninn, rune에 관한 대목을 찾아 대조한다.\n\n맡은 문장\n12. 룬 점에 쓰는 빈 룬은 오딘의 룬이라고 불린다.\n\n다른 대조관이 맡은 과제: 전사자의 사후 세계와 발키리, 로키·펜리르와 발드르의 죽음, 요르문간드와 라그나로크 이후\n\n두 번째로 맡는 일이다. 아래를 보고 다시 찾는다.\n12번: 근거를 찾지 못했다. 다른 낱말로 한 번 더 찾는다\n이미 써 본 검색어: Yggdrasil ash tree Odin hung nine nights runes / Huginn Muninn Odin ravens blank rune Odin rune / Odin runes hung tree nine nights sacrifice himself runes blank rune empty rune / Havamal Odin took up runes tree nine nights runes I took",
+    "items": [],
+    "queries": [],
+    "tokens": 0,
+    "error": "AttributeError: 'NoneType' object has no attribute 'items'"
+   },
+   {
+    "idx": 1,
+    "title": "전사자의 사후 세계와 발키리",
+    "round": 2,
+    "order": "과제: 전사자의 사후 세계와 발키리\n지시: 에다에서 Freyja의 전사자 몫, Valhalla와 Einherjar의 일상, Hel의 영역, valkyrjur의 역할과 묘사를 찾아 대조한다.\n\n맡은 문장\n4. 헬은 불길이 타오르는 뜨거운 지옥이다.\n13. 발키리는 등에 날개가 달린 여전사다.\n\n다른 대조관이 맡은 과제: 오딘과 세계수·룬, 로키·펜리르와 발드르의 죽음, 요르문간드와 라그나로크 이후\n\n두 번째로 맡는 일이다. 아래를 보고 다시 찾는다.\n4번: 근거를 찾지 못했다. 다른 낱말로 한 번 더 찾는다\n13번: 근거를 찾지 못했다. 다른 낱말로 한 번 더 찾는다\n이미 써 본 검색어: Freyja half slain warriors battle dead / Valhalla einherjar fight every day feast drink / Hel realm fire burning hot hell / valkyries women wings back description / Hel realm dead Gylfaginning cold dark flames / valkyries ride horse shield maidens wings woman",
+    "items": [
+     {
+      "number": 4,
+      "verdict": "원전과 다름",
+      "passage_id": "P0094",
+      "quote": "Hel he cast into Niflheim, and gave her power over nine worlds, that she should appoint abodes to them that are sent to her",
+      "reason": "에다는 헬의 영역을 불타는 뜨거운 지옥이라고 하지 않고 니플헤임에 둔다고 하며, 헬은 병이나 늙음으로 죽은 이들의 거처를 정한다."
+     },
+     {
+      "number": 13,
+      "verdict": "원전과 다름",
+      "passage_id": "P0106",
+      "quote": "Odin sends them to all battles, where they choose those who are to be slain, and rule over the victory.",
+      "reason": "에다에서 발키리는 오딘이 전투에 보내 죽을 자를 고르고 승리를 관장하는 존재로 나오지만, 등에 날개가 달린 모습으로 묘사되지 않는다."
+     }
+    ],
+    "queries": [
+     "Hel daughter Loki half blue half flesh gate wall high Gylfaginning",
+     "valkyries choose men doomed to die Odin ride through air water Prose Edda",
+     "Hel dish hunger knife famine bed sickness Gylfaginning",
+     "valkyries helmets shields spears horses Völuspa Grimnismal"
+    ],
+    "tokens": 4554,
+    "error": ""
+   },
+   {
+    "idx": 2,
+    "title": "로키·펜리르와 발드르의 죽음",
+    "round": 2,
+    "order": "과제: 로키·펜리르와 발드르의 죽음\n지시: 에다에서 Fenrir와 Týr의 이야기, Loki의 변신과 Sleipnir의 출생, Baldr의 죽음 및 mistletoe와 관련된 대목을 찾아 대조한다.\n\n맡은 문장\n9. 로키는 암말로 변해 슬레이프니르를 낳았다.\n\n다른 대조관이 맡은 과제: 오딘과 세계수·룬, 전사자의 사후 세계와 발키리, 요르문간드와 라그나로크 이후\n\n두 번째로 맡는 일이다. 아래를 보고 다시 찾는다.\n9번: 근거를 찾지 못했다. 다른 낱말로 한 번 더 찾는다\n이미 써 본 검색어: Fenrir Tyr hand bit off / Baldr mistletoe Loki threw / Loki mare Sleipnir birth / Loki changed himself into a mare Sleipnir gave birth Svathilfari / Sleipner mare eight legs Loki Svathilfari",
+    "items": [
+     {
+      "number": 9,
+      "verdict": "원전에 있음",
+      "passage_id": "P0121",
+      "quote": "But Loke had run such a race with Svadilfare that he some time after bore a foal.",
+      "reason": "산문 에다는 로키가 스바딜파리와 달린 뒤 새끼를 낳았다고 하며, 이 새끼가 여덟 발 달린 슬레이프니르이다."
+     }
+    ],
+    "queries": [
+     "Svadilfari Loki bore Sleipnir mare eight-legged horse"
+    ],
+    "tokens": 2704,
+    "error": ""
+   }
+  ],
+  "problems": [
+   {
+    "round": 2,
+    "number": 4,
+    "by": "코디네이터",
+    "why": "대목은 헬이 니플헤임에 있으며 병이나 늙음으로 죽은 자들의 거처를 정한다고 할 뿐, 불타거나 뜨거운 곳이 아니라는 상반된 내용을 직접 말하지 않으므로 헬의 환경에 관한 원전의 묘사를 더 찾아야 한다."
+   },
+   {
+    "round": 2,
+    "number": 13,
+    "by": "코디네이터",
+    "why": "대목은 발키리가 전투에서 죽을 자를 고르고 승리를 관장한다고만 말하며 등에 날개가 없다는 상반된 묘사를 제시하지 않으므로 발키리의 외양을 다룬 대목을 더 찾아야 한다."
+   }
+  ],
+  "verdicts": [
+   {
+    "number": 1,
+    "verdict": "원전에 있음",
+    "passage_id": "V0019",
+    "quote": "An ash I know, Yggdrasil its name, With water white is the great tree wet;",
+    "reason": "볼뤼스파는 이그드라실을 물푸레나무라고 부른다.",
+    "round": 1,
+    "worker": 1,
+    "place": "Voluspo 19연",
+    "book": "운문 에다"
+   },
+   {
+    "number": 2,
+    "verdict": "원전에 있음",
+    "passage_id": "P0080",
+    "quote": "when she rides to the battle, one half of the slain belong to her, and the other half to Odin.",
+    "reason": "산문 에다는 프레이야가 전장에 가면 전사자의 절반을 받고 나머지 절반은 오딘이 받는다고 말한다.",
+    "round": 1,
+    "worker": 2,
+    "place": "Gylfaginning VIII장 「The Asas」 24절",
+    "book": "산문 에다"
+   },
+   {
+    "number": 3,
+    "verdict": "원전에 있음",
+    "passage_id": "P0115",
+    "quote": "Toward breakfast-time they ride home to Valhal and sit down to drink.",
+    "reason": "산문 에다는 에인헤랴르가 매일 아침 싸우고 죽인 뒤 발할라로 돌아와 함께 마신다고 말한다.",
+    "round": 1,
+    "worker": 2,
+    "place": "Gylfaginning XII장 「Life In Valhal」 42절",
+    "book": "산문 에다"
+   },
+   {
+    "number": 4,
+    "verdict": "확인 필요",
+    "passage_id": "",
+    "quote": "",
+    "reason": "점검을 통과하지 못했어요. 대목은 헬이 니플헤임에 있으며 병이나 늙음으로 죽은 자들의 거처를 정한다고 할 뿐, 불타거나 뜨거운 곳이 아니라는 상반된 내용을 직접 말하지 않으므로 헬의 환경에 관한 원전의 묘사를 더 찾아야 한다.",
+    "round": 2,
+    "worker": 2,
+    "place": "",
+    "book": ""
+   },
+   {
+    "number": 5,
+    "verdict": "원전에 있음",
+    "passage_id": "P0083",
+    "quote": "But when the asas would not loose the Fenris-wolf, he bit Tyr’s hand off at the place of the wolf’s joint (the wrist; Icel. úlfliðr).",
+    "reason": "펜리르가 풀려나지 않자 티르의 손을 물어 잘랐다고 원전에 나온다.",
+    "round": 1,
+    "worker": 3,
+    "place": "Gylfaginning VIII장 「The Asas」 25절 (2)",
+    "book": "산문 에다"
+   },
+   {
+    "number": 6,
+    "verdict": "원전과 다름",
+    "passage_id": "P0173",
+    "quote": "Thor gets great renown by slaying the Midgard-serpent, but retreats only nine paces when he falls to the earth dead",
+    "reason": "요르문간드를 죽이는 이는 오딘이 아니라 토르이며, 토르는 뱀의 독으로 죽는다.",
+    "round": 1,
+    "worker": 4,
+    "place": "Gylfaginning XVI장 「Ragnarok」 56절 (2)",
+    "book": "산문 에다"
+   },
+   {
+    "number": 7,
+    "verdict": "원전에 있음",
+    "passage_id": "P0156",
+    "quote": "Hoder took the mistletoe and shot at Balder under the guidance of Loke. The dart pierced him and he fell dead to the ground.",
+    "reason": "호드르가 로키의 안내로 겨우살이를 쏘았고 그 화살이 발드르를 꿰뚫어 죽였다고 나온다.",
+    "round": 1,
+    "worker": 3,
+    "place": "Gylfaginning XV장 「The Death Of Balder」 50절 (3)",
+    "book": "산문 에다"
+   },
+   {
+    "number": 8,
+    "verdict": "원전과 다름",
+    "passage_id": "P0156",
+    "quote": "Hoder took the mistletoe and shot at Balder under the guidance of Loke.",
+    "reason": "겨우살이를 직접 던지거나 쏜 이는 로키가 아니라 호드르이고, 로키는 그를 안내했다.",
+    "round": 1,
+    "worker": 3,
+    "place": "Gylfaginning XV장 「The Death Of Balder」 50절 (3)",
+    "book": "산문 에다"
+   },
+   {
+    "number": 9,
+    "verdict": "원전에 있음",
+    "passage_id": "P0121",
+    "quote": "But Loke had run such a race with Svadilfare that he some time after bore a foal.",
+    "reason": "산문 에다는 로키가 스바딜파리와 달린 뒤 새끼를 낳았다고 하며, 이 새끼가 여덟 발 달린 슬레이프니르이다.",
+    "round": 2,
+    "worker": 3,
+    "place": "Gylfaginning XIII장 「Odin’S Horse And Frey’S Ship」 43절 (5)",
+    "book": "산문 에다"
+   },
+   {
+    "number": 10,
+    "verdict": "원전에 있음",
+    "passage_id": "V0206",
+    "quote": "I took up the runes, shrieking I took them, And forthwith back I fell.",
+    "reason": "하바말에서 오딘은 나무에 매달린 뒤 룬을 취했다고 말하며, 바로 앞 연에서는 아홉 밤 동안 매달렸다고 한다.",
+    "round": 1,
+    "worker": 1,
+    "place": "Hovamol 140연",
+    "book": "운문 에다"
+   },
+   {
+    "number": 11,
+    "verdict": "원전에 있음",
+    "passage_id": "P0111",
+    "quote": "Their names are Hugin and Munin.",
+    "reason": "길피의 속임수는 오딘의 두 까마귀 이름을 후긴과 무닌이라고 명시한다.",
+    "round": 1,
+    "worker": 1,
+    "place": "Gylfaginning XII장 「Life In Valhal」 39절 (2)",
+    "book": "산문 에다"
+   },
+   {
+    "number": 12,
+    "verdict": "확인 필요",
+    "passage_id": "",
+    "quote": "",
+    "reason": "검색된 에다 대목에는 여러 종류의 룬은 나오지만 빈 룬을 오딘의 룬이라고 부른다는 내용은 확인되지 않는다.",
+    "round": 1,
+    "worker": 1,
+    "place": "",
+    "book": ""
+   },
+   {
+    "number": 13,
+    "verdict": "확인 필요",
+    "passage_id": "",
+    "quote": "",
+    "reason": "점검을 통과하지 못했어요. 대목은 발키리가 전투에서 죽을 자를 고르고 승리를 관장한다고만 말하며 등에 날개가 없다는 상반된 묘사를 제시하지 않으므로 발키리의 외양을 다룬 대목을 더 찾아야 한다.",
+    "round": 2,
+    "worker": 2,
+    "place": "",
+    "book": ""
+   },
+   {
+    "number": 14,
+    "verdict": "원전과 다름",
+    "passage_id": "P0178",
+    "quote": "The earth rises again from the sea, and is green and fair. The fields unsown produce their harvests.",
+    "reason": "라그나로크 뒤에는 아무것도 남지 않는 것이 아니라 땅이 바다에서 다시 솟고 신들과 생존자들이 남는다.",
+    "round": 1,
+    "worker": 4,
+    "place": "Gylfaginning XVII장 「Regeneration」 58절",
+    "book": "산문 에다"
+   }
+  ],
+  "rewrite": [
+   {
+    "text": "이그드라실은 커다란 물푸레나무예요.",
+    "numbers": [
+     1
+    ]
+   },
+   {
+    "text": "프레이야는 전쟁터에서 죽은 사람의 절반을 데려가고, 나머지 절반은 오딘이 데려가요.",
+    "numbers": [
+     2
+    ]
+   },
+   {
+    "text": "발할라의 전사들은 날마다 싸우고 죽인 뒤 발할라로 돌아와 함께 앉아 마셔요.",
+    "numbers": [
+     3
+    ]
+   },
+   {
+    "text": "펜리르는 풀어 주지 않자 티르의 손을 물어 잘랐어요.",
+    "numbers": [
+     5
+    ]
+   },
+   {
+    "text": "요르문간드를 죽이는 이는 오딘이 아니라 토르이고, 토르는 뱀의 독으로 죽어요.",
+    "numbers": [
+     6
+    ]
+   },
+   {
+    "text": "호드르는 로키의 안내로 겨우살이를 쏘아 발드르를 죽였어요.",
+    "numbers": [
+     7,
+     8
+    ]
+   },
+   {
+    "text": "로키는 암말로 변해 스바딜파리와 달린 뒤 슬레이프니르를 낳았고, 슬레이프니르는 여덟 발 달린 말이에요.",
+    "numbers": [
+     9
+    ]
+   },
+   {
+    "text": "오딘은 룬을 얻은 뒤 아홉 밤 동안 나무에 매달렸다고 말해요.",
+    "numbers": [
+     10
+    ]
+   },
+   {
+    "text": "오딘의 까마귀 두 마리는 후긴과 무닌이에요.",
+    "numbers": [
+     11
+    ]
+   },
+   {
+    "text": "라그나로크 뒤에는 땅이 바다에서 다시 솟아 푸르고 아름다워지며, 신들과 생존자들이 남아요.",
+    "numbers": [
+     14
+    ]
+   }
+  ],
+  "times": [
+   {
+    "name": "기획",
+    "begin": 0.0,
+    "end": 10.5
+   },
+   {
+    "name": "대조관 1",
+    "begin": 10.5,
+    "end": 25.1,
+    "title": "오딘과 세계수·룬",
+    "round": 1
+   },
+   {
+    "name": "대조관 2",
+    "begin": 10.5,
+    "end": 25.5,
+    "title": "전사자의 사후 세계와 발키리",
+    "round": 1
+   },
+   {
+    "name": "대조관 3",
+    "begin": 10.5,
+    "end": 26.9,
+    "title": "로키·펜리르와 발드르의 죽음",
+    "round": 1
+   },
+   {
+    "name": "대조관 4",
+    "begin": 10.5,
+    "end": 18.8,
+    "title": "요르문간드와 라그나로크 이후",
+    "round": 1
+   },
+   {
+    "name": "점검",
+    "begin": 26.9,
+    "end": 28.8,
+    "round": 1
+   },
+   {
+    "name": "대조관 1",
+    "begin": 28.8,
+    "end": 49.0,
+    "title": "오딘과 세계수·룬",
+    "round": 2
+   },
+   {
+    "name": "대조관 2",
+    "begin": 28.8,
+    "end": 38.0,
+    "title": "전사자의 사후 세계와 발키리",
+    "round": 2
+   },
+   {
+    "name": "대조관 3",
+    "begin": 28.8,
+    "end": 36.0,
+    "title": "로키·펜리르와 발드르의 죽음",
+    "round": 2
+   },
+   {
+    "name": "점검",
+    "begin": 49.0,
+    "end": 60.3,
+    "round": 2
+   },
+   {
+    "name": "종합",
+    "begin": 60.3,
+    "end": 66.1
+   }
+  ],
+  "lead_tokens": 12767,
+  "searches": 23,
+  "tokens": 56538,
+  "seconds": 66.1
+ },
+ "single": {
+  "sentences": [
+   "이그드라실은 커다란 물푸레나무다.",
+   "프레이야는 전쟁터에서 죽은 사람의 절반을 데려간다.",
+   "발할라의 전사들은 날마다 싸우고 다시 함께 앉아 마신다.",
+   "헬은 불길이 타오르는 뜨거운 지옥이다.",
+   "펜리르는 티르의 손을 물어 잘랐다.",
+   "거대한 뱀 요르문간드를 죽인 것은 오딘이다.",
+   "발드르는 겨우살이에 맞아 죽었다.",
+   "그 겨우살이를 직접 던진 것은 로키다.",
+   "로키는 암말로 변해 슬레이프니르를 낳았다.",
+   "오딘은 룬을 얻으려고 아홉 밤 동안 나무에 매달렸다.",
+   "오딘의 까마귀 두 마리는 후긴과 무닌이다.",
+   "룬 점에 쓰는 빈 룬은 오딘의 룬이라고 불린다.",
+   "발키리는 등에 날개가 달린 여전사다.",
+   "라그나로크가 끝나면 세상에는 아무것도 남지 않는다."
+  ],
+  "verdicts": [
+   {
+    "number": 1,
+    "verdict": "원전에 있음",
+    "passage_id": "V0019",
+    "quote": "An ash I know, Yggdrasil its name, With water white is the great tree wet;",
+    "reason": "원전은 이그드라실을 물푸레나무(ash)라고 말합니다.",
+    "place": "Voluspo 19연",
+    "problem": ""
+   },
+   {
+    "number": 2,
+    "verdict": "원전에 있음",
+    "passage_id": "P0080",
+    "quote": "when she rides to the battle, one half of the slain belong to her,",
+    "reason": "원전은 프레이야가 전투의 전사자 절반을 차지한다고 말합니다.",
+    "place": "Gylfaginning VIII장 「The Asas」 24절",
+    "problem": ""
+   },
+   {
+    "number": 3,
+    "verdict": "원전에 있음",
+    "passage_id": "P0115",
+    "quote": "Every morning, when they have dressed themselves, they take their weapons and go out into the court and fight",
+    "reason": "원전은 에인헤랴르가 아침마다 싸운 뒤 발할라로 돌아와 함께 술을 마신다고 말합니다.",
+    "place": "Gylfaginning XII장 「Life In Valhal」 42절",
+    "problem": ""
+   },
+   {
+    "number": 4,
+    "verdict": "원전과 다름",
+    "passage_id": "P0094",
+    "quote": "Hel he cast into Niflheim, and gave her power over nine worlds,",
+    "reason": "원전의 헬은 불타는 지옥이 아니라 니플헤임에 있으며 병이나 늙음으로 죽은 이들의 거처를 정하는 존재입니다.",
+    "place": "Gylfaginning IX장 「Loke And His Offspring」 34절 (2)",
+    "problem": ""
+   },
+   {
+    "number": 5,
+    "verdict": "원전에 있음",
+    "passage_id": "P0083",
+    "quote": "he bit Tyr’s hand off at the place of the wolf’s joint",
+    "reason": "원전은 펜리르 늑대가 티르의 손을 물어 잘랐다고 말합니다.",
+    "place": "Gylfaginning VIII장 「The Asas」 25절 (2)",
+    "problem": ""
+   },
+   {
+    "number": 6,
+    "verdict": "원전과 다름",
+    "passage_id": "P0173",
+    "quote": "Thor gets great renown by slaying the Midgard-serpent,",
+    "reason": "원전에서는 오딘이 아니라 토르가 미드가르드의 뱀을 죽입니다.",
+    "place": "Gylfaginning XVI장 「Ragnarok」 56절 (2)",
+    "problem": ""
+   },
+   {
+    "number": 7,
+    "verdict": "원전에 있음",
+    "passage_id": "P0156",
+    "quote": "Hoder took the mistletoe and shot at Balder under the guidance of Loke.",
+    "reason": "원전에서는 겨우살이가 발드르를 꿰뚫어 그가 죽습니다.",
+    "place": "Gylfaginning XV장 「The Death Of Balder」 50절 (3)",
+    "problem": ""
+   },
+   {
+    "number": 8,
+    "verdict": "원전과 다름",
+    "passage_id": "P0156",
+    "quote": "Hoder took the mistletoe and shot at Balder under the guidance of Loke.",
+    "reason": "원전에서는 로키가 직접 던진 것이 아니라, 로키의 인도를 받은 호드르가 겨우살이를 쏘았습니다.",
+    "place": "Gylfaginning XV장 「The Death Of Balder」 50절 (3)",
+    "problem": ""
+   },
+   {
+    "number": 9,
+    "verdict": "원전에 있음",
+    "passage_id": "V0726",
+    "quote": "And Sleipnir bore he to Svathilfari;",
+    "reason": "원전은 로키가 스바딜파리에게서 슬레이프니르를 낳았다고 말하며, 산문 에다의 이 이야기에서는 그가 암말로 나타납니다.",
+    "place": "Hyndluljoth 42연",
+    "problem": ""
+   },
+   {
+    "number": 10,
+    "verdict": "원전에 있음",
+    "passage_id": "V0205",
+    "quote": "I ween that I hung on the windy tree, Hung there for nights full nine;",
+    "reason": "원전은 오딘이 아홉 밤 동안 나무에 매달렸고, 바로 다음 연에서 룬을 집어 들었다고 말합니다.",
+    "place": "Hovamol 139연",
+    "problem": ""
+   },
+   {
+    "number": 11,
+    "verdict": "원전에 있음",
+    "passage_id": "P0111",
+    "quote": "Their names are Hugin and Munin.",
+    "reason": "원전은 오딘의 두 까마귀 이름을 후긴과 무닌이라고 밝힙니다.",
+    "place": "Gylfaginning XII장 「Life In Valhal」 39절 (2)",
+    "problem": ""
+   },
+   {
+    "number": 12,
+    "verdict": "확인 필요",
+    "passage_id": "",
+    "quote": "",
+    "reason": "검색한 에다 대목에서는 점에 쓰는 빈 룬이나 그것을 ‘오딘의 룬’이라고 부르는 명칭을 확인하지 못했습니다.",
+    "place": "",
+    "problem": ""
+   },
+   {
+    "number": 13,
+    "verdict": "확인 필요",
+    "passage_id": "",
+    "quote": "",
+    "reason": "검색한 에다 대목에서는 발키리가 등에 날개가 달린 여전사라는 묘사를 확인하지 못했습니다.",
+    "place": "",
+    "problem": ""
+   },
+   {
+    "number": 14,
+    "verdict": "원전과 다름",
+    "passage_id": "V0059",
+    "quote": "Now do I see the earth anew Rise all green from the waves again;",
+    "reason": "원전에서는 라그나로크 뒤에 땅이 다시 푸르게 솟아납니다.",
+    "place": "Voluspo 59연",
+    "problem": ""
+   }
+  ],
+  "rewrite": [
+   {
+    "text": "이그드라실은 커다란 물푸레나무예요.",
+    "numbers": [
+     1
+    ]
+   },
+   {
+    "text": "프레이야는 전투에서 죽은 이들의 절반을 데려가요.",
+    "numbers": [
+     2
+    ]
+   },
+   {
+    "text": "발할라의 전사들은 날마다 싸운 뒤 함께 앉아 술을 마셔요.",
+    "numbers": [
+     3
+    ]
+   },
+   {
+    "text": "헬은 니플헤임에 있으며, 병이나 늙음으로 죽은 이들의 거처를 정해요.",
+    "numbers": [
+     4
+    ]
+   },
+   {
+    "text": "펜리르는 티르의 손을 물어 잘랐어요.",
+    "numbers": [
+     5
+    ]
+   },
+   {
+    "text": "거대한 미드가르드의 뱀 요르문간드를 죽인 것은 토르예요.",
+    "numbers": [
+     6
+    ]
+   },
+   {
+    "text": "발드르는 로키의 인도를 받은 호드르가 쏜 겨우살이에 맞아 죽었어요.",
+    "numbers": [
+     7,
+     8
+    ]
+   },
+   {
+    "text": "로키는 암말이 되어 스바딜파리에게서 슬레이프니르를 낳았어요.",
+    "numbers": [
+     9
+    ]
+   },
+   {
+    "text": "오딘은 룬을 얻고 아홉 밤 동안 나무에 매달렸어요.",
+    "numbers": [
+     10
+    ]
+   },
+   {
+    "text": "오딘의 까마귀 두 마리는 후긴과 무닌이에요.",
+    "numbers": [
+     11
+    ]
+   },
+   {
+    "text": "라그나로크 뒤에는 땅이 다시 푸르게 솟아나요.",
+    "numbers": [
+     14
+    ]
+   }
+  ],
+  "queries": [
+   "Yggdrasil great ash tree",
+   "Freyja half slain battle Folkvangr",
+   "Valhalla every day fight sit together drink",
+   "Hel fire hot hell cold",
+   "Fenrir Tyr hand bite",
+   "Jormungandr Thor kill serpent Ragnarok",
+   "Baldr mistletoe killed Loki throw",
+   "Loki mare Sleipnir gave birth",
+   "Odin nine nights tree runes Huginn Muninn",
+   "Valkyries winged women warriors Ragnarok earth rises survives",
+   "blank rune Odin rune divination",
+   "Loki took form mare stallion Svadilfari Sleipnir bore Gylfaginning",
+   "Havamal 139 took up runes screaming fell back",
+   "Hel hall cold dish Hunger bed Sickness Gylfaginning",
+   "Valkyrie wings Edda swan maiden feather garment",
+   "Ragnarok survivors earth green Baldr Hodr sons Odin Thor Voluspo",
+   "Odin rune blank rune divination Edda",
+   "\"Loki\" \"mare\" \"Sleipner\" Gylfaginning",
+   "\"took the form of a mare\" Loki Edda"
+  ],
+  "searches": 19,
+  "budget": 23,
+  "tokens": 45684,
+  "seconds": 44.5
+ },
+ "team_m": {
+  "문장 수": 14,
+  "정답과 같은 판정": 14,
+  "단정한 판정": 11,
+  "원문에 있는 근거": 11,
+  "틀린 단정": 0,
+  "검색 횟수": 23,
+  "토큰": 56538,
+  "걸린 시간(초)": 66.1,
+  "점검에서 걸린 것": 2,
+  "점검 전 정답": 13
+ },
+ "single_m": {
+  "문장 수": 14,
+  "정답과 같은 판정": 14,
+  "단정한 판정": 12,
+  "원문에 있는 근거": 12,
+  "틀린 단정": 0,
+  "검색 횟수": 19,
+  "토큰": 45684,
+  "걸린 시간(초)": 44.5
+ }
+}

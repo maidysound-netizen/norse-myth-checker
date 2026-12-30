@@ -1,0 +1,806 @@
+{
+ "input": "movie",
+ "turn": "1",
+ "team": {
+  "sentences": [
+   "토르의 망치 이름은 묠니르다.",
+   "묠니르는 죽어 가는 별의 심장에서 만들어졌다.",
+   "토르의 어머니는 여왕 프리가다.",
+   "로키는 오딘이 입양한 아들이다.",
+   "로키의 아버지는 서리 거인의 왕 라우페이다.",
+   "죽음의 여신 헬라는 오딘의 첫째 딸이다.",
+   "오딘은 한쪽 눈이 없다.",
+   "오딘의 말은 다리가 여덟 개다.",
+   "헤임달은 무지개다리 비프로스트를 지킨다.",
+   "발키리는 날개 달린 말을 타고 다닌다.",
+   "라그나로크 때 수르트가 세상을 불태운다.",
+   "로키의 아내 이름은 시긴이다."
+  ],
+  "skipped": [],
+  "tasks": [
+   {
+    "title": "토르와 묠니르",
+    "brief": "에다에서 Thor와 Mjǫllnir의 이름, 망치가 만들어진 이야기와 관련 대목을 찾아 맞춰 본다.",
+    "numbers": [
+     1,
+     2
+    ],
+    "idx": 0
+   },
+   {
+    "title": "오딘·프리그·로키·헬의 혈연과 가족",
+    "brief": "에다에서 Thor의 어머니, Frigg, Loki의 혈연 및 혼인, Laufey, Hel의 부모와 오딘과의 관계를 다루는 대목을 찾아 맞춰 본다.",
+    "numbers": [
+     3,
+     4,
+     5,
+     6,
+     12
+    ],
+    "idx": 1
+   },
+   {
+    "title": "오딘과 슬레이프니르",
+    "brief": "에다에서 Odin의 눈과 말 Sleipnir의 다리 및 기원에 관한 대목을 찾아 맞춰 본다.",
+    "numbers": [
+     7,
+     8
+    ],
+    "idx": 2
+   },
+   {
+    "title": "헤임달·발키리와 라그나로크",
+    "brief": "에다에서 Heimdallr와 Bifröst, valkyrjur의 이동·말, Ragnarök에서 Surtr의 역할을 다루는 대목을 찾아 맞춰 본다.",
+    "numbers": [
+     9,
+     10,
+     11
+    ],
+    "idx": 3
+   }
+  ],
+  "works": [
+   {
+    "idx": 0,
+    "title": "토르와 묠니르",
+    "round": 1,
+    "order": "과제: 토르와 묠니르\n지시: 에다에서 Thor와 Mjǫllnir의 이름, 망치가 만들어진 이야기와 관련 대목을 찾아 맞춰 본다.\n\n맡은 문장\n1. 토르의 망치 이름은 묠니르다.\n2. 묠니르는 죽어 가는 별의 심장에서 만들어졌다.\n\n다른 대조관이 맡은 과제: 오딘·프리그·로키·헬의 혈연과 가족, 오딘과 슬레이프니르, 헤임달·발키리와 라그나로크",
+    "items": [
+     {
+      "number": 1,
+      "verdict": "원전에 있음",
+      "passage_id": "V0550",
+      "quote": "Unmanly one, cease, or the mighty hammer, Mjollnir, shall close thy mouth;",
+      "reason": "운문 에다에서 토르가 자신의 강력한 망치를 Mjollnir라고 부른다."
+     },
+     {
+      "number": 2,
+      "verdict": "원전과 다름",
+      "passage_id": "P0236",
+      "quote": "Thereupon he took a hammer out of the furnace.",
+      "reason": "산문 에다에서는 묠니르가 죽어 가는 별의 심장에서가 아니라 대장간의 화로에서 나온 망치로 묘사된다."
+     }
+    ],
+    "queries": [
+     "Thor Mjollnir hammer made dwarfs Sindri Brokkr",
+     "Mjollnir forged hammer Brokkr Sindri furnace Loki fly",
+     "hammer out of furnace Brok Thor Mjollnir dwarf iron Skaldskaparmal"
+    ],
+    "tokens": 7400,
+    "error": ""
+   },
+   {
+    "idx": 1,
+    "title": "오딘·프리그·로키·헬의 혈연과 가족",
+    "round": 1,
+    "order": "과제: 오딘·프리그·로키·헬의 혈연과 가족\n지시: 에다에서 Thor의 어머니, Frigg, Loki의 혈연 및 혼인, Laufey, Hel의 부모와 오딘과의 관계를 다루는 대목을 찾아 맞춰 본다.\n\n맡은 문장\n3. 토르의 어머니는 여왕 프리가다.\n4. 로키는 오딘이 입양한 아들이다.\n5. 로키의 아버지는 서리 거인의 왕 라우페이다.\n6. 죽음의 여신 헬라는 오딘의 첫째 딸이다.\n12. 로키의 아내 이름은 시긴이다.\n\n다른 대조관이 맡은 과제: 토르와 묠니르, 오딘과 슬레이프니르, 헤임달·발키리와 라그나로크",
+    "items": [
+     {
+      "number": 3,
+      "verdict": "원전과 다름",
+      "passage_id": "P0050",
+      "quote": "Jord (earth) was his daughter and his wife; with her he begat his first son, and that is Asa-Thor.",
+      "reason": "에다에서는 토르의 어머니를 프리그가 아니라 요르드(대지)라고 한다."
+     },
+     {
+      "number": 4,
+      "verdict": "원전과 다름",
+      "passage_id": "V0496",
+      "quote": "Remember, Othin, in olden days That we both our blood have mixed;",
+      "reason": "에다에서는 로키가 오딘의 입양아들이 아니라 오딘과 피를 섞은 혈맹의 형제로 묘사된다."
+     },
+     {
+      "number": 5,
+      "verdict": "원전과 다름",
+      "passage_id": "P0092",
+      "quote": "His father is the giant Farbaute, but his mother’s name is Laufey, or Nal.",
+      "reason": "에다에서는 로키의 아버지가 거인 파르바우테이고 라우페이는 어머니이며, 라우페이를 서리 거인의 왕이라고 하지 않는다."
+     },
+     {
+      "number": 6,
+      "verdict": "원전과 다름",
+      "passage_id": "P0093",
+      "quote": "With her he begat three children. The first was the Fenris-wolf; the second, Jormungand, that is, the Midgard-serpent, and the third, Hel.",
+      "reason": "에다에서는 헬이 오딘의 첫째 딸이 아니라 로키와 앙그르보다의 셋째 자녀로 나온다."
+     },
+     {
+      "number": 12,
+      "verdict": "원전에 있음",
+      "passage_id": "P0092",
+      "quote": "His wife hight Sygin, and their son, Nare, or Narfe.",
+      "reason": "에다에서는 로키의 아내 이름을 시긴(영문 표기 Sygin)이라고 한다."
+     }
+    ],
+    "queries": [
+     "Thor mother Frigg Odin wife goddess earth Jorth mother",
+     "Loki son of Laufey Farbauti Odin adopted son blood brother",
+     "Hel daughter of Loki Angrboda Odin Loki wife Sigyn",
+     "Odin adopted Loki son Loki blood brother Odin Hel daughter first child"
+    ],
+    "tokens": 8543,
+    "error": ""
+   },
+   {
+    "idx": 2,
+    "title": "오딘과 슬레이프니르",
+    "round": 1,
+    "order": "과제: 오딘과 슬레이프니르\n지시: 에다에서 Odin의 눈과 말 Sleipnir의 다리 및 기원에 관한 대목을 찾아 맞춰 본다.\n\n맡은 문장\n7. 오딘은 한쪽 눈이 없다.\n8. 오딘의 말은 다리가 여덟 개다.\n\n다른 대조관이 맡은 과제: 토르와 묠니르, 오딘·프리그·로키·헬의 혈연과 가족, 헤임달·발키리와 라그나로크",
+    "items": [
+     {
+      "number": 7,
+      "verdict": "원전에 있음",
+      "passage_id": "P0062",
+      "quote": "he did not get it before he left one of his eyes as a pledge.",
+      "reason": "오딘은 샘물을 받는 대가로 자신의 한쪽 눈을 맡겼다고 나온다."
+     },
+     {
+      "number": 8,
+      "verdict": "원전에 있음",
+      "passage_id": "P0062",
+      "quote": "Sleipner is the best one; he belongs to Odin, and he has eight feet.",
+      "reason": "슬레이프니르는 오딘의 말이며 다리가 여덟 개라고 명시되어 있다."
+     }
+    ],
+    "queries": [
+     "Odin one eye missing eye",
+     "Sleipnir eight legs Odin horse"
+    ],
+    "tokens": 3002,
+    "error": ""
+   },
+   {
+    "idx": 3,
+    "title": "헤임달·발키리와 라그나로크",
+    "round": 1,
+    "order": "과제: 헤임달·발키리와 라그나로크\n지시: 에다에서 Heimdallr와 Bifröst, valkyrjur의 이동·말, Ragnarök에서 Surtr의 역할을 다루는 대목을 찾아 맞춰 본다.\n\n맡은 문장\n9. 헤임달은 무지개다리 비프로스트를 지킨다.\n10. 발키리는 날개 달린 말을 타고 다닌다.\n11. 라그나로크 때 수르트가 세상을 불태운다.\n\n다른 대조관이 맡은 과제: 토르와 묠니르, 오딘·프리그·로키·헬의 혈연과 가족, 오딘과 슬레이프니르",
+    "items": [
+     {
+      "number": 9,
+      "verdict": "확인 필요",
+      "passage_id": "",
+      "quote": "",
+      "reason": "검색한 대목에서는 비프로스트가 다리라는 내용은 보이지만 헤임달이 그것을 지킨다는 근거를 찾지 못했다."
+     },
+     {
+      "number": 10,
+      "verdict": "원전과 다름",
+      "passage_id": "V0031",
+      "quote": "On all sides saw I Valkyries assemble, Ready to ride to the ranks of the gods; Skuld bore the shield, and Skogul rode next, Guth, Hild, Gondul, and Geirskogul.",
+      "reason": "원전은 발키리가 신들의 대열로 말을 타고 간다고 하지만 날개 달린 말을 탄다고 하지는 않는다."
+     },
+     {
+      "number": 11,
+      "verdict": "원전에 있음",
+      "passage_id": "P0173",
+      "quote": "Thereupon Surt flings fire over the earth and burns up all the world.",
+      "reason": "라그나로크에서 수르트가 불을 지르며 온 세상을 태운다고 원전에 나온다."
+     }
+    ],
+    "queries": [
+     "Heimdallr Bifrost rainbow bridge guards",
+     "valkyries winged horses ride fly",
+     "Surtr fire burns world Ragnarok",
+     "Heimdallr guards Bifrost bridge watch",
+     "Valkyries ride horses wings feather cloak"
+    ],
+    "tokens": 7037,
+    "error": ""
+   },
+   {
+    "idx": 0,
+    "title": "토르와 묠니르",
+    "round": 2,
+    "order": "과제: 토르와 묠니르\n지시: 에다에서 Thor와 Mjǫllnir의 이름, 망치가 만들어진 이야기와 관련 대목을 찾아 맞춰 본다.\n\n맡은 문장\n1. 토르의 망치 이름은 묠니르다.\n2. 묠니르는 죽어 가는 별의 심장에서 만들어졌다.\n\n다른 대조관이 맡은 과제: 오딘·프리그·로키·헬의 혈연과 가족, 오딘과 슬레이프니르, 헤임달·발키리와 라그나로크\n\n앞서 낸 판정이 점검에서 걸렸다. 다시 찾아 고친다.\n1번: 인용문은 ‘Mjollnir’라는 망치의 이름은 보여 주지만, 그것이 토르의 망치라는 소유 관계는 원문 한 줄만으로 확인되지 않는다.\n2번: 인용문은 누군가가 화로에서 망치를 꺼냈다는 내용일 뿐, 그 망치가 묠니르인지 또는 묠니르의 제작 재료가 무엇인지 확인해 주지 않는다.",
+    "items": [
+     {
+      "number": 1,
+      "verdict": "원전에 있음",
+      "passage_id": "P0125",
+      "quote": "In the morning, just before daybreak, he arose, dressed himself, took the hammer Mjolner, lifted it and hallowed the goat-skins.",
+      "reason": "원문은 토르가 묠니르라는 망치를 집어 들었다고 하므로 토르의 망치 이름이 묠니르라는 내용이 나온다."
+     },
+     {
+      "number": 2,
+      "verdict": "원전과 다름",
+      "passage_id": "P0235",
+      "quote": "Then Sindre placed iron in the furnace, and requested Brok to work the bellows, adding that otherwise all would be worthless.",
+      "reason": "원문에서 망치를 만드는 장면의 재료는 죽어 가는 별의 심장이 아니라 화로에 넣은 철로 나온다."
+     }
+    ],
+    "queries": [
+     "Thor Mjollnir hammer name",
+     "Mjollnir forged made Loki Sif hammer smiths",
+     "Thor hammer Mjollnir Svartalfheim furnace",
+     "Mjolner hammer iron furnace Sindre Brok"
+    ],
+    "tokens": 7782,
+    "error": ""
+   },
+   {
+    "idx": 1,
+    "title": "오딘·프리그·로키·헬의 혈연과 가족",
+    "round": 2,
+    "order": "과제: 오딘·프리그·로키·헬의 혈연과 가족\n지시: 에다에서 Thor의 어머니, Frigg, Loki의 혈연 및 혼인, Laufey, Hel의 부모와 오딘과의 관계를 다루는 대목을 찾아 맞춰 본다.\n\n맡은 문장\n4. 로키는 오딘이 입양한 아들이다.\n6. 죽음의 여신 헬라는 오딘의 첫째 딸이다.\n\n다른 대조관이 맡은 과제: 토르와 묠니르, 오딘과 슬레이프니르, 헤임달·발키리와 라그나로크\n\n앞서 낸 판정이 점검에서 걸렸다. 다시 찾아 고친다.\n4번: 인용문은 로키와 오딘이 피를 섞었다고 말하지만, 로키가 오딘의 입양아가 아니라는 점이나 혈맹의 형제라는 관계를 명시하지는 않는다.\n6번: 인용문은 헬이 셋째 아이임을 말하지만 ‘그녀’와 아이들의 부모가 누구인지 원문 한 줄 안에서 드러나지 않아 오딘의 딸이 아니라는 판정을 뒷받침하지 못한다.",
+    "items": [
+     {
+      "number": 4,
+      "verdict": "확인 필요",
+      "passage_id": "V0496",
+      "quote": "Remember, Othin, in olden days That we both our blood have mixed; Then didst thou promise no ale to pour, Unless it were brought for us both.",
+      "reason": "원전은 오딘과 로키가 피를 섞었다고 말하지만, 로키가 오딘의 양아들이라는지 혈맹의 형제라는지를 명시하지 않는다."
+     },
+     {
+      "number": 6,
+      "verdict": "원전과 다름",
+      "passage_id": "P0093",
+      "quote": "With her he begat three children. The first was the Fenris-wolf; the second, Jormungand, that is, the Midgard-serpent, and the third, Hel.",
+      "reason": "원전에서는 헬이 오딘의 첫째 딸이 아니라 로키가 앙그르보다와 낳은 세 아이 중 셋째로 나온다."
+     }
+    ],
+    "queries": [
+     "Loki Odin blood brothers Laufey Hel daughter Odin children Angrboda",
+     "Hel third child Loki Angrboda Odin daughter",
+     "Loki Odin blood brother mixed blood brother Lokasenna",
+     "Odin Hel daughter Loki Angerboda Niflheim",
+     "Hel daughter of Loki Odin cast her Niflheim"
+    ],
+    "tokens": 7171,
+    "error": ""
+   },
+   {
+    "idx": 3,
+    "title": "헤임달·발키리와 라그나로크",
+    "round": 2,
+    "order": "과제: 헤임달·발키리와 라그나로크\n지시: 에다에서 Heimdallr와 Bifröst, valkyrjur의 이동·말, Ragnarök에서 Surtr의 역할을 다루는 대목을 찾아 맞춰 본다.\n\n맡은 문장\n10. 발키리는 날개 달린 말을 타고 다닌다.\n\n다른 대조관이 맡은 과제: 토르와 묠니르, 오딘·프리그·로키·헬의 혈연과 가족, 오딘과 슬레이프니르\n\n앞서 낸 판정이 점검에서 걸렸다. 다시 찾아 고친다.\n10번: 인용문은 발키리들이 탄다는 내용은 있으나 그 말에 날개가 없다고 명시하지 않아 ‘날개 달린 말을 타고 다닌다’는 주장과 다르다는 판정을 확정할 수 없다.",
+    "items": [
+     {
+      "number": 10,
+      "verdict": "확인 필요",
+      "passage_id": "V0031",
+      "quote": "Of Herjan’s maidens the list have ye heard, Valkyries ready to ride o’er the earth.",
+      "reason": "에다에는 발키리가 땅 위를 달릴 준비를 한다고 나오지만, 그 말에 날개가 있는지는 밝히지 않는다."
+     }
+    ],
+    "queries": [
+     "valkyries ride horses wings winged horses"
+    ],
+    "tokens": 2046,
+    "error": ""
+   }
+  ],
+  "problems": [
+   {
+    "round": 1,
+    "number": 1,
+    "by": "코디네이터",
+    "why": "인용문은 ‘Mjollnir’라는 망치의 이름은 보여 주지만, 그것이 토르의 망치라는 소유 관계는 원문 한 줄만으로 확인되지 않는다."
+   },
+   {
+    "round": 1,
+    "number": 2,
+    "by": "코디네이터",
+    "why": "인용문은 누군가가 화로에서 망치를 꺼냈다는 내용일 뿐, 그 망치가 묠니르인지 또는 묠니르의 제작 재료가 무엇인지 확인해 주지 않는다."
+   },
+   {
+    "round": 1,
+    "number": 4,
+    "by": "코디네이터",
+    "why": "인용문은 로키와 오딘이 피를 섞었다고 말하지만, 로키가 오딘의 입양아가 아니라는 점이나 혈맹의 형제라는 관계를 명시하지는 않는다."
+   },
+   {
+    "round": 1,
+    "number": 6,
+    "by": "코디네이터",
+    "why": "인용문은 헬이 셋째 아이임을 말하지만 ‘그녀’와 아이들의 부모가 누구인지 원문 한 줄 안에서 드러나지 않아 오딘의 딸이 아니라는 판정을 뒷받침하지 못한다."
+   },
+   {
+    "round": 1,
+    "number": 10,
+    "by": "코디네이터",
+    "why": "인용문은 발키리들이 탄다는 내용은 있으나 그 말에 날개가 없다고 명시하지 않아 ‘날개 달린 말을 타고 다닌다’는 주장과 다르다는 판정을 확정할 수 없다."
+   }
+  ],
+  "verdicts": [
+   {
+    "number": 1,
+    "verdict": "원전에 있음",
+    "passage_id": "P0125",
+    "quote": "In the morning, just before daybreak, he arose, dressed himself, took the hammer Mjolner, lifted it and hallowed the goat-skins.",
+    "reason": "원문은 토르가 묠니르라는 망치를 집어 들었다고 하므로 토르의 망치 이름이 묠니르라는 내용이 나온다.",
+    "round": 2,
+    "worker": 1,
+    "place": "Gylfaginning XIV장 「Thor’S Adventures」 (3)",
+    "book": "산문 에다"
+   },
+   {
+    "number": 2,
+    "verdict": "원전과 다름",
+    "passage_id": "P0235",
+    "quote": "Then Sindre placed iron in the furnace, and requested Brok to work the bellows, adding that otherwise all would be worthless.",
+    "reason": "원문에서 망치를 만드는 장면의 재료는 죽어 가는 별의 심장이 아니라 화로에 넣은 철로 나온다.",
+    "round": 2,
+    "worker": 1,
+    "place": "Skáldskaparmál 「Loke’S Wager With The Dwarfs」 (2)",
+    "book": "산문 에다"
+   },
+   {
+    "number": 3,
+    "verdict": "원전과 다름",
+    "passage_id": "P0050",
+    "quote": "Jord (earth) was his daughter and his wife; with her he begat his first son, and that is Asa-Thor.",
+    "reason": "에다에서는 토르의 어머니를 프리그가 아니라 요르드(대지)라고 한다.",
+    "round": 1,
+    "worker": 2,
+    "place": "Gylfaginning V장 「The Creation--(Continued.)」 9절 (2)",
+    "book": "산문 에다"
+   },
+   {
+    "number": 4,
+    "verdict": "확인 필요",
+    "passage_id": "V0496",
+    "quote": "Remember, Othin, in olden days That we both our blood have mixed; Then didst thou promise no ale to pour, Unless it were brought for us both.",
+    "reason": "원전은 오딘과 로키가 피를 섞었다고 말하지만, 로키가 오딘의 양아들이라는지 혈맹의 형제라는지를 명시하지 않는다.",
+    "round": 2,
+    "worker": 2,
+    "place": "Lokasenna 9연",
+    "book": "운문 에다"
+   },
+   {
+    "number": 5,
+    "verdict": "원전과 다름",
+    "passage_id": "P0092",
+    "quote": "His father is the giant Farbaute, but his mother’s name is Laufey, or Nal.",
+    "reason": "에다에서는 로키의 아버지가 거인 파르바우테이고 라우페이는 어머니이며, 라우페이를 서리 거인의 왕이라고 하지 않는다.",
+    "round": 1,
+    "worker": 2,
+    "place": "Gylfaginning IX장 「Loke And His Offspring」 33절",
+    "book": "산문 에다"
+   },
+   {
+    "number": 6,
+    "verdict": "원전과 다름",
+    "passage_id": "P0093",
+    "quote": "With her he begat three children. The first was the Fenris-wolf; the second, Jormungand, that is, the Midgard-serpent, and the third, Hel.",
+    "reason": "원전에서는 헬이 오딘의 첫째 딸이 아니라 로키가 앙그르보다와 낳은 세 아이 중 셋째로 나온다.",
+    "round": 2,
+    "worker": 2,
+    "place": "Gylfaginning IX장 「Loke And His Offspring」 34절",
+    "book": "산문 에다"
+   },
+   {
+    "number": 7,
+    "verdict": "원전에 있음",
+    "passage_id": "P0062",
+    "quote": "he did not get it before he left one of his eyes as a pledge.",
+    "reason": "오딘은 샘물을 받는 대가로 자신의 한쪽 눈을 맡겼다고 나온다.",
+    "round": 1,
+    "worker": 3,
+    "place": "Gylfaginning VII장 「On The Wonderful Things In Heaven」 15절 (2)",
+    "book": "산문 에다"
+   },
+   {
+    "number": 8,
+    "verdict": "원전에 있음",
+    "passage_id": "P0062",
+    "quote": "Sleipner is the best one; he belongs to Odin, and he has eight feet.",
+    "reason": "슬레이프니르는 오딘의 말이며 다리가 여덟 개라고 명시되어 있다.",
+    "round": 1,
+    "worker": 3,
+    "place": "Gylfaginning VII장 「On The Wonderful Things In Heaven」 15절 (2)",
+    "book": "산문 에다"
+   },
+   {
+    "number": 9,
+    "verdict": "확인 필요",
+    "passage_id": "",
+    "quote": "",
+    "reason": "검색한 대목에서는 비프로스트가 다리라는 내용은 보이지만 헤임달이 그것을 지킨다는 근거를 찾지 못했다.",
+    "round": 1,
+    "worker": 4,
+    "place": "",
+    "book": ""
+   },
+   {
+    "number": 10,
+    "verdict": "확인 필요",
+    "passage_id": "V0031",
+    "quote": "Of Herjan’s maidens the list have ye heard, Valkyries ready to ride o’er the earth.",
+    "reason": "에다에는 발키리가 땅 위를 달릴 준비를 한다고 나오지만, 그 말에 날개가 있는지는 밝히지 않는다.",
+    "round": 2,
+    "worker": 4,
+    "place": "Voluspo 31연",
+    "book": "운문 에다"
+   },
+   {
+    "number": 11,
+    "verdict": "원전에 있음",
+    "passage_id": "P0173",
+    "quote": "Thereupon Surt flings fire over the earth and burns up all the world.",
+    "reason": "라그나로크에서 수르트가 불을 지르며 온 세상을 태운다고 원전에 나온다.",
+    "round": 1,
+    "worker": 4,
+    "place": "Gylfaginning XVI장 「Ragnarok」 56절 (2)",
+    "book": "산문 에다"
+   },
+   {
+    "number": 12,
+    "verdict": "원전에 있음",
+    "passage_id": "P0092",
+    "quote": "His wife hight Sygin, and their son, Nare, or Narfe.",
+    "reason": "에다에서는 로키의 아내 이름을 시긴(영문 표기 Sygin)이라고 한다.",
+    "round": 1,
+    "worker": 2,
+    "place": "Gylfaginning IX장 「Loke And His Offspring」 33절",
+    "book": "산문 에다"
+   }
+  ],
+  "rewrite": [
+   {
+    "text": "토르의 망치 이름은 묠니르예요. 묠니르는 화로에 넣은 철로 만들었어요.",
+    "numbers": [
+     1,
+     2
+    ]
+   },
+   {
+    "text": "토르의 어머니는 요르드, 곧 대지예요.",
+    "numbers": [
+     3
+    ]
+   },
+   {
+    "text": "로키의 아버지는 거인 파르바우테이고, 어머니는 라우페이 또는 날이에요.",
+    "numbers": [
+     5
+    ]
+   },
+   {
+    "text": "헬은 로키와 앙그르보다의 셋째 아이예요.",
+    "numbers": [
+     6
+    ]
+   },
+   {
+    "text": "오딘은 샘물을 얻기 위해 한쪽 눈을 맡겼어요. 오딘의 말 슬레이프니르는 다리가 여덟 개예요.",
+    "numbers": [
+     7,
+     8
+    ]
+   },
+   {
+    "text": "라그나로크 때 수르트가 불을 질러 온 세상을 태워요.",
+    "numbers": [
+     11
+    ]
+   },
+   {
+    "text": "로키의 아내 이름은 시긴이에요.",
+    "numbers": [
+     12
+    ]
+   }
+  ],
+  "times": [
+   {
+    "name": "기획",
+    "begin": 0.0,
+    "end": 5.4
+   },
+   {
+    "name": "대조관 1",
+    "begin": 5.4,
+    "end": 16.9,
+    "title": "토르와 묠니르",
+    "round": 1
+   },
+   {
+    "name": "대조관 2",
+    "begin": 5.4,
+    "end": 19.7,
+    "title": "오딘·프리그·로키·헬의 혈연과 가족",
+    "round": 1
+   },
+   {
+    "name": "대조관 3",
+    "begin": 5.4,
+    "end": 12.1,
+    "title": "오딘과 슬레이프니르",
+    "round": 1
+   },
+   {
+    "name": "대조관 4",
+    "begin": 5.4,
+    "end": 16.5,
+    "title": "헤임달·발키리와 라그나로크",
+    "round": 1
+   },
+   {
+    "name": "점검",
+    "begin": 19.7,
+    "end": 32.7,
+    "round": 1
+   },
+   {
+    "name": "대조관 1",
+    "begin": 32.7,
+    "end": 43.3,
+    "title": "토르와 묠니르",
+    "round": 2
+   },
+   {
+    "name": "대조관 2",
+    "begin": 32.7,
+    "end": 45.6,
+    "title": "오딘·프리그·로키·헬의 혈연과 가족",
+    "round": 2
+   },
+   {
+    "name": "대조관 4",
+    "begin": 32.7,
+    "end": 37.8,
+    "title": "헤임달·발키리와 라그나로크",
+    "round": 2
+   },
+   {
+    "name": "점검",
+    "begin": 45.6,
+    "end": 47.2,
+    "round": 2
+   },
+   {
+    "name": "종합",
+    "begin": 47.2,
+    "end": 50.8
+   }
+  ],
+  "lead_tokens": 5497,
+  "searches": 24,
+  "tokens": 48478,
+  "seconds": 50.8
+ },
+ "single": {
+  "sentences": [
+   "토르의 망치 이름은 묠니르다.",
+   "묠니르는 죽어 가는 별의 심장에서 만들어졌다.",
+   "토르의 어머니는 여왕 프리가다.",
+   "로키는 오딘이 입양한 아들이다.",
+   "로키의 아버지는 서리 거인의 왕 라우페이다.",
+   "죽음의 여신 헬라는 오딘의 첫째 딸이다.",
+   "오딘은 한쪽 눈이 없다.",
+   "오딘의 말은 다리가 여덟 개다.",
+   "헤임달은 무지개다리 비프로스트를 지킨다.",
+   "발키리는 날개 달린 말을 타고 다닌다.",
+   "라그나로크 때 수르트가 세상을 불태운다.",
+   "로키의 아내 이름은 시긴이다."
+  ],
+  "verdicts": [
+   {
+    "number": 1,
+    "verdict": "원전에 있음",
+    "passage_id": "V0550",
+    "quote": "the mighty hammer, Mjollnir, shall close thy mouth;",
+    "reason": "토르가 자신의 강력한 망치를 묠니르라고 직접 부릅니다.",
+    "place": "Lokasenna 63연",
+    "problem": ""
+   },
+   {
+    "number": 2,
+    "verdict": "확인 필요",
+    "passage_id": "",
+    "quote": "",
+    "reason": "검색한 에다 대목에서는 묠니르가 죽어 가는 별의 심장에서 만들어졌다는 내용을 찾지 못했습니다.",
+    "place": "",
+    "problem": ""
+   },
+   {
+    "number": 3,
+    "verdict": "원전과 다름",
+    "passage_id": "P0050",
+    "quote": "Jord (earth) was his daughter and his wife; with her he begat his first son, and that is Asa-Thor.",
+    "reason": "산문 에다는 토르를 오딘과 요르드(땅) 사이의 첫아들이라고 말합니다.",
+    "place": "Gylfaginning V장 「The Creation--(Continued.)」 9절 (2)",
+    "problem": ""
+   },
+   {
+    "number": 4,
+    "verdict": "원전과 다름",
+    "passage_id": "V0496",
+    "quote": "Remember, Othin, in olden days That we both our blood have mixed;",
+    "reason": "운문 에다에서는 로키가 오딘과 서로 피를 섞었다고 말하며, 입양 관계로 말하지 않습니다.",
+    "place": "Lokasenna 9연",
+    "problem": ""
+   },
+   {
+    "number": 5,
+    "verdict": "원전과 다름",
+    "passage_id": "P0092",
+    "quote": "His father is the giant Farbaute, but his mother’s name is Laufey, or Nal.",
+    "reason": "산문 에다는 라우페이를 로키의 어머니, 거인 파르바우티를 아버지라고 합니다.",
+    "place": "Gylfaginning IX장 「Loke And His Offspring」 33절",
+    "problem": ""
+   },
+   {
+    "number": 6,
+    "verdict": "원전과 다름",
+    "passage_id": "P0093",
+    "quote": "With her he begat three children. The first was the Fenris-wolf; the second, Jormungand, that is, the Midgard-serpent, and the third, Hel.",
+    "reason": "산문 에다는 헬을 로키와 앙그르보다의 셋째 아이로 말합니다.",
+    "place": "Gylfaginning IX장 「Loke And His Offspring」 34절",
+    "problem": ""
+   },
+   {
+    "number": 7,
+    "verdict": "원전에 있음",
+    "passage_id": "V0029",
+    "quote": "I know where Othin’s eye is hidden, Deep in the wide-famed well of Mimir;",
+    "reason": "운문 에다는 오딘의 눈 하나가 미미르의 샘에 숨겨져 있다고 말합니다.",
+    "place": "Voluspo 29연",
+    "problem": ""
+   },
+   {
+    "number": 8,
+    "verdict": "원전에 있음",
+    "passage_id": "P0062",
+    "quote": "Sleipner is the best one; he belongs to Odin, and he has eight feet.",
+    "reason": "산문 에다는 오딘의 말 슬레이프니르가 여덟 발을 가졌다고 합니다.",
+    "place": "Gylfaginning VII장 「On The Wonderful Things In Heaven」 15절 (2)",
+    "problem": ""
+   },
+   {
+    "number": 9,
+    "verdict": "원전에 있음",
+    "passage_id": "P0085",
+    "quote": "He is the ward of the gods, and sits at the end of heaven, guarding the bridge against the mountain-giants.",
+    "reason": "산문 에다는 헤임달이 비프로스트 가까이에서 다리를 지킨다고 말합니다.",
+    "place": "Gylfaginning VIII장 「The Asas」 27절",
+    "problem": ""
+   },
+   {
+    "number": 10,
+    "verdict": "확인 필요",
+    "passage_id": "",
+    "quote": "",
+    "reason": "검색한 에다 대목에는 발키리가 날개 달린 말을 탄다는 내용을 찾지 못했습니다.",
+    "place": "",
+    "problem": ""
+   },
+   {
+    "number": 11,
+    "verdict": "원전에 있음",
+    "passage_id": "P0173",
+    "quote": "Thereupon Surt flings fire over the earth and burns up all the world.",
+    "reason": "산문 에다는 수르트가 불을 땅 위로 던져 온 세상을 태운다고 말합니다.",
+    "place": "Gylfaginning XVI장 「Ragnarok」 56절 (2)",
+    "problem": ""
+   },
+   {
+    "number": 12,
+    "verdict": "원전에 있음",
+    "passage_id": "P0092",
+    "quote": "His wife hight Sygin, and their son, Nare, or Narfe.",
+    "reason": "산문 에다는 로키의 아내를 시긴이라고 합니다.",
+    "place": "Gylfaginning IX장 「Loke And His Offspring」 33절",
+    "problem": ""
+   }
+  ],
+  "rewrite": [
+   {
+    "text": "토르의 망치 이름은 묠니르예요.",
+    "numbers": [
+     1
+    ]
+   },
+   {
+    "text": "토르는 오딘과 요르드(땅) 사이에서 난 첫아들이에요.",
+    "numbers": [
+     3
+    ]
+   },
+   {
+    "text": "로키와 오딘은 서로 피를 섞고, 술은 둘 모두에게 가져오지 않으면 마시지 않겠다고 약속한 사이로 나와요.",
+    "numbers": [
+     4
+    ]
+   },
+   {
+    "text": "로키의 아버지는 거인 파르바우티이고, 어머니는 라우페이예요.",
+    "numbers": [
+     5
+    ]
+   },
+   {
+    "text": "헬은 로키와 앙그르보다 사이에서 난 셋째 아이예요. 앞의 두 아이는 펜리르 늑대와 미드가르드뱀이에요.",
+    "numbers": [
+     6
+    ]
+   },
+   {
+    "text": "오딘은 한쪽 눈을 미미르의 샘에 숨겨 두었어요. 그의 말 슬레이프니르는 여덟 발을 가졌어요.",
+    "numbers": [
+     7,
+     8
+    ]
+   },
+   {
+    "text": "헤임달은 비프로스트 가까이에서 산의 거인들을 막으며 다리를 지켜요.",
+    "numbers": [
+     9
+    ]
+   },
+   {
+    "text": "라그나로크 때 수르트는 불을 땅 위로 던져 온 세상을 태워요.",
+    "numbers": [
+     11
+    ]
+   },
+   {
+    "text": "로키의 아내 이름은 시긴이에요.",
+    "numbers": [
+     12
+    ]
+   }
+  ],
+  "queries": [
+   "Thor hammer Mjollnir",
+   "Thor mother Frigg Earth Fjorgyn",
+   "Loki father Farbauti Laufey wife Sigyn",
+   "Odin one eye Mimir well",
+   "Sleipnir eight legs Odin horse",
+   "Heimdall guards Bifrost bridge",
+   "Valkyries horses fly",
+   "Surtr fire world Ragnarok",
+   "Hel daughter Loki Odin",
+   "Loki Odin blood brothers adopted son",
+   "Mjollnir made dwarfs Sindri Brokk hammer",
+   "Hel daughter Loki Angrboda",
+   "Loki Odin foster brother blood mixed",
+   "Sindre Brok Mjollnir hammer Thor iron furnace"
+  ],
+  "searches": 14,
+  "budget": 24,
+  "tokens": 28320,
+  "seconds": 40.2
+ },
+ "team_m": {
+  "문장 수": 12,
+  "정답과 같은 판정": 10,
+  "단정한 판정": 9,
+  "원문에 있는 근거": 9,
+  "틀린 단정": 0,
+  "검색 횟수": 24,
+  "토큰": 48478,
+  "걸린 시간(초)": 50.8,
+  "점검에서 걸린 것": 5,
+  "점검 전 정답": 10
+ },
+ "single_m": {
+  "문장 수": 12,
+  "정답과 같은 판정": 11,
+  "단정한 판정": 10,
+  "원문에 있는 근거": 10,
+  "틀린 단정": 0,
+  "검색 횟수": 14,
+  "토큰": 28320,
+  "걸린 시간(초)": 40.2
+ }
+}
