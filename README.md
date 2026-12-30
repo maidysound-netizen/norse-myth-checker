@@ -48,6 +48,7 @@ python compare.py proof game 1
 | `baseline.py` | 비교 대상인 단일 에이전트 |
 | `compare.py` | 같은 입력으로 둘을 돌리고 채점 |
 | `app.py`, `web/` | 데모 화면 |
+| `web/race.html`, `web/cogiblin.png` | 비교 화면에 넣은 코기블린 경주. 저장된 기록의 시간과 횟수에 맞춰 움직이고, 검색 하나하나의 때는 고르게 나눠 그렸어요. 코기블린은 코기와 고블린을 섞은 캐릭터이고, AI 그림 도구로 만든 그림을 도트로 줄인 것이 들어 있어요 |
 | `common.py` | 상한 숫자, 판정 형식, 검색 도구, 코드 점검 |
 | `edda.py` | 에다 검색과 원문 확인 |
 | `build_edda.py` | 원전 텍스트를 대목으로 나눠 `data/edda.json`을 만드는 코드 |

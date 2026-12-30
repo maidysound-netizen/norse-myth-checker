@@ -94,6 +94,46 @@ def saved():
     return [json.loads(p.read_text(encoding="utf-8")) for d in INPUTS for p in sorted(RUNS.glob(f"{d['id']}-*.json"))]
 
 
+@app.get("/api/race")
+def race():
+    """경주 화면에 쓸 기록. 글마다 두 번씩 돌린 팀과 혼자의 단계, 판정, 토큰, 시간을 모은다."""
+    runs = []
+    for r in (r for r in saved() if str(r["turn"]) in ("1", "2")):   # 세 번째부터는 경주에 쓰지 않는다
+        data, team = next(d for d in INPUTS if d["id"] == r["input"]), r["team"]
+
+        def side(result: dict) -> dict:
+            got = {v["number"]: v["verdict"] for v in result["verdicts"]}
+            verdicts = [got.get(n, "") for n in range(1, len(data["items"]) + 1)]
+            return {"v": verdicts, "ok": [v in i["answer"] for v, i in zip(verdicts, data["items"])], "tok": result["tokens"],
+                    "sec": result["seconds"], "n": result["searches"], "text": result["rewrite"]}
+
+        def phase(name: str, label: str, turn: int | None = None) -> list:
+            spans = [t for t in team["times"] if t["name"].startswith(name) and t.get("round") == turn]
+            return [{"k": label, "a": min(t["begin"] for t in spans), "b": max(t["end"] for t in spans)}] if spans else []
+
+        works = {(w["idx"] + 1, w["round"]): w for w in team["works"]}
+        jobs = [(t, works[int(t["name"].split()[1]), t["round"]]) for t in team["times"] if t["name"].startswith("대조관")]
+        runs.append({"id": f"{r['input']}-{r['turn']}", "title": data["title"].split(" (")[0], "turn": int(r["turn"]), "n": len(data["items"]),
+                     "s": team["sentences"], "solo": side(r["single"]), "team": {
+                         **side(team),
+                         "phases": phase("기획", "기획") + phase("대조관", "대조", 1) + phase("점검", "점검", 1) + phase("대조관", "다시 대조", 2)
+                                   + phase("점검", "다시 점검", 2) + phase("종합", "종합") + phase("글 점검", "글 점검"),
+                         "jobs": [{"idx": w["idx"], "a": t["begin"], "b": t["end"], "n": len(w["queries"]), "err": bool(w["error"]),
+                                   "v": {v["number"]: v["verdict"] for v in w["items"]}} for t, w in jobs]}})
+    if [r["turn"] for r in runs] != [1, 2] * len(INPUTS):
+        raise HTTPException(404, "글마다 1회와 2회 기록이 있어야 경주를 볼 수 있어요. python compare.py run movie 1 처럼 돌려 주세요.")
+
+    def total(some: list) -> dict:
+        out = {}
+        for who in ("team", "solo"):
+            each = {"tok": [r[who]["tok"] for r in some], "sec": [r[who]["sec"] for r in some], "ok": [sum(r[who]["ok"]) for r in some]}
+            out[who] = {**{k: round(sum(v), 1) for k, v in each.items()}, **{k + "s": v for k, v in each.items()}}
+        return out
+
+    pairs = [runs[i:i + 2] for i in range(0, len(runs), 2)]
+    return {"runs": runs, "byText": [{"title": p[0]["title"], "n": p[0]["n"], **total(p)} for p in pairs], "sum": total(runs)}
+
+
 @app.get("/")
 def home():
     return FileResponse(HERE / "web" / "index.html")
@@ -104,9 +144,11 @@ def compare():
     return FileResponse(HERE / "web" / "compare.html")
 
 
-@app.get("/style.css")
-def style():
-    return FileResponse(HERE / "web" / "style.css")
+@app.get("/{name}")
+def asset(name: str):
+    if name not in ("style.css", "race.html", "cogiblin.png"):
+        raise HTTPException(404, "그런 파일은 없어요.")
+    return FileResponse(HERE / "web" / name)
 
 
 if __name__ == "__main__":
