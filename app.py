@@ -20,7 +20,7 @@ HERE = Path(__file__).parent
 RUNS = HERE / "output" / "runs"
 INPUTS = json.loads((HERE / "data" / "inputs.json").read_text(encoding="utf-8"))
 MAX_CHARS, MAX_JOBS = 1500, 2
-KEEP = ("sentences", "skipped", "tasks", "works", "problems", "verdicts", "rewrite", "times", "searches", "tokens", "seconds")
+KEEP = ("sentences", "skipped", "tasks", "works", "problems", "verdicts", "rewrite", "fixes", "times", "searches", "tokens", "seconds")
 
 app = FastAPI()
 jobs: dict[str, dict] = {}
@@ -34,7 +34,7 @@ def work(job: dict, text: str) -> None:
     from graph import run_team   # 키가 없어도 저장된 예시는 볼 수 있게 여기서 불러온다
 
     def on_step(node: str, update: dict) -> None:
-        for key in ("sentences", "tasks", "verdicts", "rewrite"):
+        for key in ("sentences", "tasks", "verdicts", "rewrite", "fixes"):
             if key in update:
                 job[key] = update[key]
         for key in ("works", "times", "problems"):

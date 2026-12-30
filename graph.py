@@ -1,4 +1,4 @@
-"""대조관 팀: 기획(코디네이터) → 대조관 여러 명(동시) → 점검(코드 + 코디네이터) → 종합(코디네이터)"""
+"""대조관 팀: 기획(코디네이터) → 대조관 여러 명(동시) → 점검(코드 + 코디네이터) → 종합(코디네이터) → 글 점검(코디네이터)"""
 import operator
 import sys
 import time
@@ -27,6 +27,7 @@ class TeamState(TypedDict):
     problems: Annotated[list, operator.add]      # 점검에서 걸린 것 [{round, number, by, why}]
     verdicts: list                               # 점검을 통과한 최종 판정
     rewrite: list                                # 원전에 맞게 고쳐 쓴 글 [{text, numbers}]
+    fixes: list                                  # 글 점검에서 바로잡은 줄 [{line, before, after, why}]
     lead_tokens: Annotated[int, operator.add]
     started: float
     times: Annotated[list, operator.add]         # 노드마다 시작과 끝 시각(초)
@@ -71,6 +72,16 @@ class Rewrite(BaseModel):
     lines: list[Line]
 
 
+class Fix(BaseModel):
+    line: int = Field(description="뜻이 달라진 줄의 번호")
+    why: str = Field(description="근거와 무엇이 다른지 쉬운 한국어 한 문장으로")
+    text: str = Field(description="그 줄만 바로잡은 문장 하나. 쉬운 해요체. 줄 번호는 쓰지 않는다")
+
+
+class Proof(BaseModel):
+    wrong: list[Fix] = Field(description="근거와 뜻이 달라진 줄만. 없으면 빈 목록")
+
+
 PLAN_PROMPT = f"""너는 북유럽신화 대조팀의 코디네이터다. 번호가 붙은 문장들을 읽고, 원전 에다와 맞춰 볼 과제로 나눈다.
 - 같은 대목을 찾아보면 함께 풀리는 문장끼리 묶는다. 기준은 인물이나 이야기다.
 - 과제는 1~{MAX_TASKS}개. 문장이 서너 개뿐이거나 한 이야기면 1개로 충분하다. 억지로 나누지 않는다.
@@ -93,6 +104,12 @@ WRITE_PROMPT = f"""너는 코디네이터다. 판정표를 보고, 처음 글을
 - '{FOUND}' 문장은 살리고, '{DIFFERENT}' 문장은 이유에 적힌 원전 내용으로 바꾼다. '{UNSURE}' 문장은 쓰지 않는다.
 - 판정표에 있는 내용만 쓴다. 새 사실을 더하지 않는다.
 - 쉬운 해요체로, 겹치는 말은 합쳐서 자연스럽게 잇는다. 문장마다 근거가 된 문장 번호를 numbers 에 넣는다."""
+
+
+PROOF_PROMPT = """너는 코디네이터다. 고쳐 쓴 글을 한 줄씩, 근거가 된 판정 이유와 에다 대목에 맞춰 보고 뜻이 달라진 줄을 찾는다.
+- 일이 일어난 순서, 누가 누구에게 했는지, 가족 관계, 이름, 수, 맞다와 아니다가 뒤집히지 않았는지 본다.
+- 뜻이 달라진 줄만 wrong 에 넣고, 그 줄만 바로잡는다. 근거에 있는 내용만 쓰고 새 사실을 더하지 않는다.
+- 말투, 이름 표기 차이, 줄여 쓴 것은 문제가 아니다. 맞는 줄은 넣지 않는다."""
 
 
 def ask(schema, system: str, user: str):
@@ -235,17 +252,42 @@ def synthesize(state: TeamState) -> dict:
     return {"rewrite": [l for l in lines if l["numbers"]], "lead_tokens": used, "times": [span(state, "종합", t0)]}
 
 
+def proofread(state: TeamState) -> dict:
+    """⑤ 글 점검: 고쳐 쓴 글을 근거와 다시 맞춰 보고, 뜻이 달라진 줄만 바로잡는다. 한 번만 한다."""
+    t0, lines, by = time.time(), state["rewrite"], {v["number"]: v for v in state["verdicts"]}
+    if not lines:
+        return {"fixes": []}
+    parts = []
+    for i, l in enumerate(lines, 1):
+        basis = "\n".join(f"  - 처음 문장: {state['sentences'][n - 1]} / {by[n]['verdict']} / {by[n]['reason']} / 대목 {by[n]['passage_id']}" for n in l["numbers"])
+        parts.append(f"{i}번 줄: {l['text']}\n{basis}")
+    passages = dict.fromkeys(by[n]["passage_id"] for l in lines for n in l["numbers"])
+    try:
+        p, used = ask(Proof, PROOF_PROMPT, "\n".join(parts) + "\n\n대목과 바로 앞뒤\n" + "\n\n".join(f"<{i}>\n{edda.around(i)}" for i in passages))
+    except Exception as e:          # 점검이 실패해도 고쳐 쓴 글은 그대로 남긴다
+        return {"fixes": [], "times": [span(state, "글 점검", t0, error=f"{type(e).__name__}: {e}"[:300])]}
+    new, fixes = [dict(l) for l in lines], {}
+    for f in p.wrong:               # 없는 줄, 빈 문장, 바뀐 것이 없는 답은 코드가 버린다
+        text = f.text.strip()
+        if 1 <= f.line <= len(lines) and f.line not in fixes and text and text != lines[f.line - 1]["text"]:
+            fixes[f.line] = {"line": f.line, "before": lines[f.line - 1]["text"], "after": text, "why": f.why}
+            new[f.line - 1]["text"] = text
+    return {"rewrite": new, "fixes": [fixes[i] for i in sorted(fixes)], "lead_tokens": used, "times": [span(state, "글 점검", t0)]}
+
+
 def build():
     g = StateGraph(TeamState)
     g.add_node("plan", plan)
     g.add_node("checker", checker)
     g.add_node("review", review)
     g.add_node("synthesize", synthesize)
+    g.add_node("proofread", proofread)
     g.add_edge(START, "plan")
     g.add_conditional_edges("plan", send_workers, ["checker"])
     g.add_edge("checker", "review")
     g.add_conditional_edges("review", after_review, ["checker", "synthesize"])
-    g.add_edge("synthesize", END)
+    g.add_edge("synthesize", "proofread")
+    g.add_edge("proofread", END)
     return g.compile()
 
 
@@ -281,4 +323,6 @@ if __name__ == "__main__":
     for p in out["problems"]:
         print("점검에서 걸림:", p)
     print("고쳐 쓴 글:", " ".join(l["text"] for l in out["rewrite"]))
+    for f in out["fixes"]:
+        print(f"글 점검에서 바로잡음: {f['before']} → {f['after']} ({f['why']})")
     print(f"검색 {out['searches']}번, 토큰 {out['tokens']:,}, {out['seconds']}초")

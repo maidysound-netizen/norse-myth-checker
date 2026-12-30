@@ -22,7 +22,7 @@ python app.py
 
 브라우저에서 http://127.0.0.1:8777 을 열어요. 키가 없어도 저장된 예시 결과와 비교 화면은 볼 수 있어요.
 
-규칙 시험 7개는 키 없이 돌아가요.
+규칙 시험 10개는 키 없이 돌아가요.
 
 ```bash
 python test_team.py
@@ -34,21 +34,28 @@ python test_team.py
 python compare.py run movie 1
 ```
 
+글 점검만 저장된 기록에 해 보려면 이렇게 해요. 키가 필요해요. `output/runs/`의 기록은 그대로 두고, `output/proof/`에 있는 같은 이름의 결과를 덮어써요.
+
+```bash
+python compare.py proof game 1
+```
+
 ## 파일
 
 | 파일 | 하는 일 |
 |---|---|
-| `graph.py` | 대조관 팀 (기획 → 대조관 → 점검 → 종합) |
+| `graph.py` | 대조관 팀 (기획 → 대조관 → 점검 → 종합 → 글 점검) |
 | `baseline.py` | 비교 대상인 단일 에이전트 |
 | `compare.py` | 같은 입력으로 둘을 돌리고 채점 |
 | `app.py`, `web/` | 데모 화면 |
 | `common.py` | 상한 숫자, 판정 형식, 검색 도구, 코드 점검 |
 | `edda.py` | 에다 검색과 원문 확인 |
 | `build_edda.py` | 원전 텍스트를 대목으로 나눠 `data/edda.json`을 만드는 코드 |
-| `test_team.py` | 모델을 부르지 않는 규칙 시험 7개 |
+| `test_team.py` | 모델을 부르지 않는 규칙 시험 10개 |
 | `data/inputs.json` | 비교에 쓴 입력과 정답표 |
-| `output/runs/` | 비교 실행 기록 |
-| `output/demo-run.json`, `output/*.png` | 데모를 눌러 본 기록과 화면 |
+| `output/runs/` | 비교 실행 기록 (글 점검을 넣기 전) |
+| `output/proof/` | 위 기록의 글에 글 점검만 해 본 결과 |
+| `output/demo-run.json`, `output/*.png` | 데모를 눌러 본 기록과 화면 (글 점검을 넣기 전) |
 | `output/first-try/` | 점검 방식을 고치기 전의 기록(`game-1`, `movie-1`, `small-1`)과 고친 뒤 시험한 기록(`game-dev`, `movie-dev`) |
 
 ## 원전

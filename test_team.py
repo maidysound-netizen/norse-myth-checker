@@ -15,8 +15,9 @@ REAL = {"verdict": FOUND, "passage_id": "P0076", "quote": "when he girds himself
 FAKE = {**REAL, "quote": "Thor bought the belt at a market in Asgard"}
 
 
-def run(text, tasks, answer, weak=()):
-    """answer(과제 제목, 바퀴, 문장 번호) 가 대조관의 답이다. 예외를 내면 그 대조관이 실패한 것이다."""
+def run(text, tasks, answer, weak=(), wrong=()):
+    """answer(과제 제목, 바퀴, 문장 번호) 가 대조관의 답이다. 예외를 내면 그 대조관이 실패한 것이다.
+    wrong 은 글 점검의 답 [(줄, 바로잡은 문장)] 이고, 예외를 넣으면 글 점검이 실패한다."""
     calls = []
 
     def ask(schema, system, user):
@@ -24,6 +25,10 @@ def run(text, tasks, answer, weak=()):
             return graph.Plan(tasks=[graph.Task(title=t, brief="", numbers=n) for t, n in tasks], skipped=[]), 10
         if schema is graph.Review:
             return graph.Review(weak=[graph.Weak(number=n, why="대목이 다르다") for n in weak]), 10
+        if schema is graph.Proof:
+            if isinstance(wrong, Exception):
+                raise wrong
+            return graph.Proof(wrong=[graph.Fix(line=i, why="순서가 다르다", text=t) for i, t in wrong]), 10
         return graph.Rewrite(lines=[graph.Line(text=f"{n}번 문장", numbers=[n]) for n in range(1, 30)]), 10
 
     def create_agent(*_, **__):
@@ -96,6 +101,25 @@ def test_plan_is_repaired_by_code():
 def test_missing_verdict_is_noticed():
     out, _ = run(TEXT, SPLIT, lambda title, again, n: None if title == "오딘" else REAL)
     assert by_number(out)[3]["verdict"] == UNSURE
+
+
+def test_proofread_fixes_only_the_wrong_line():
+    out, _ = run(TEXT, SPLIT, lambda *_: REAL, wrong=[(2, "바로잡은 문장")])
+    assert [l["text"] for l in out["rewrite"]] == ["1번 문장", "바로잡은 문장", "3번 문장"]
+    assert [l["numbers"] for l in out["rewrite"]] == [[1], [2], [3]], "근거 번호는 그대로여야 한다"
+    assert [(f["line"], f["before"], f["after"]) for f in out["fixes"]] == [(2, "2번 문장", "바로잡은 문장")]
+
+
+def test_proofread_ignores_broken_answers():
+    out, _ = run(TEXT, SPLIT, lambda *_: REAL, wrong=[(0, "없는 줄"), (99, "없는 줄"), (1, "  "), (3, "3번 문장"), (2, "먼저"), (2, "나중")])
+    assert [l["text"] for l in out["rewrite"]] == ["1번 문장", "먼저", "3번 문장"]
+    assert len(out["fixes"]) == 1
+
+
+def test_failed_proofread_keeps_the_text():
+    out, _ = run(TEXT, SPLIT, lambda *_: REAL, wrong=RuntimeError("일부러 낸 오류"))
+    assert [l["text"] for l in out["rewrite"]] == ["1번 문장", "2번 문장", "3번 문장"] and out["fixes"] == []
+    assert [t["error"] for t in out["times"] if t["name"] == "글 점검"][0].startswith("RuntimeError")
 
 
 def test_long_text_is_cut():

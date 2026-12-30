@@ -2,9 +2,11 @@
 
 python compare.py run movie 1     입력 하나를 한 번 돌려 output/runs/movie-1.json 에 남긴다
 python compare.py table           남은 기록을 모아 output/compare.json 과 표를 만든다
+python compare.py proof game 1    남은 기록의 고쳐 쓴 글에 글 점검만 해 보고 output/proof/game-1.json 에 남긴다
 """
 import json
 import sys
+import time
 from pathlib import Path
 
 from common import UNSURE, check_by_code
@@ -41,11 +43,24 @@ def run(input_id: str, turn: str) -> None:
     team_m, single_m = measure(team, data["items"]), measure(single, data["items"])
     team_m["점검에서 걸린 것"] = len(team["problems"])
     team_m["점검 전 정답"] = measure({**team, "verdicts": first}, data["items"])["정답과 같은 판정"]
-    keep = {k: team[k] for k in ("sentences", "skipped", "tasks", "works", "problems", "verdicts", "rewrite", "times", "lead_tokens", "searches", "tokens", "seconds")}
+    keep = {k: team[k] for k in ("sentences", "skipped", "tasks", "works", "problems", "verdicts", "rewrite", "fixes", "times", "lead_tokens", "searches", "tokens", "seconds")}
     RUNS.mkdir(parents=True, exist_ok=True)
     (RUNS / f"{input_id}-{turn}.json").write_text(json.dumps(
         {"input": input_id, "turn": turn, "team": keep, "single": single, "team_m": team_m, "single_m": single_m}, ensure_ascii=False, indent=1), encoding="utf-8")
     print(input_id, turn, "팀", team_m, "\n        단일", single_m)
+
+
+def proof(input_id: str, turn: str) -> None:
+    """글 점검을 넣기 전의 기록에 그 단계만 해 본다. 원래 기록은 바꾸지 않는다."""
+    from graph import proofread
+    team, t0 = json.loads((RUNS / f"{input_id}-{turn}.json").read_text(encoding="utf-8"))["team"], time.time()
+    got = proofread({**team, "started": t0})
+    out = {"input": input_id, "turn": turn, "lines": len(team["rewrite"]), "fixes": got["fixes"], "tokens": got.get("lead_tokens", 0),
+           "seconds": round(time.time() - t0, 1), "error": got["times"][0].get("error", "") if got.get("times") else ""}
+    folder = HERE / "output" / "proof"
+    folder.mkdir(parents=True, exist_ok=True)
+    (folder / f"{input_id}-{turn}.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(json.dumps(out, ensure_ascii=False, indent=1))
 
 
 def table() -> None:
@@ -65,4 +80,4 @@ def table() -> None:
 
 
 if __name__ == "__main__":
-    run(*sys.argv[2:4]) if sys.argv[1] == "run" else table()
+    {"run": run, "proof": proof, "table": table}[sys.argv[1]](*sys.argv[2:4])
