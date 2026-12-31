@@ -90,8 +90,14 @@ def inputs():
 
 @app.get("/api/saved")
 def saved():
-    """비교 화면과 첫 화면 예시에 쓰는 저장된 실행 기록."""
+    """비교 화면과 경주에 쓰는 저장된 실행 기록."""
     return [json.loads(p.read_text(encoding="utf-8")) for d in INPUTS for p in sorted(RUNS.glob(f"{d['id']}-*.json"))]
+
+
+@app.get("/api/replay")
+def replay():
+    """첫 화면의 49초 재현과 예시 결과에 쓸 기록. 데모를 한 번 눌러 본 기록이다."""
+    return json.loads((HERE / "output" / "demo-run.json").read_text(encoding="utf-8"))
 
 
 @app.get("/api/race")
@@ -146,7 +152,7 @@ def compare():
 
 @app.get("/{name}")
 def asset(name: str):
-    if name not in ("style.css", "race.html", "cogiblin.png"):
+    if name not in ("style.css", "race.html", "replay.html", "cogiblin.png"):
         raise HTTPException(404, "그런 파일은 없어요.")
     return FileResponse(HERE / "web" / name)
 
